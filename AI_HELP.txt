@@ -1,0 +1,3850 @@
+https://ttsmaker.com/zh-hk
+
+
+http://localhost:8888/c15/regrfid.php?MAC=48:3F:DA:C9:B4:4D&KEY=0477406866&IP=140.23.23.45
+http://iot.arduino.org.tw:8888/c15/regrfid.php?MAC=48:3F:DA:C9:B4:4D&KEY=0477406866&IP=140.23.23.45
+
+
+請問下列html + javascript ，有資料，但是圖表出不來:
+封面.jpg
+I use "BMDuinoUNO開發板.jpg" to connect to "MPU-6050.png" to demo a 陀螺儀功能， 希望應用在IoT、AI、Intelligent City , Future World, please help me to draw a image , which resolution is 1600x1600, which can present all elements mentioned above with  "BMDuinoUNO開發板.jpg" & "MPU-6050.png" in this image necessary ，
+
+請解釋下列Arduino C語言程式的指令、功能、攥寫技巧與流程
+
+請用繁體中文註解介紹『紅外測溫模組』的技術、原理、相關應用、發展領域等等
+
+幫我將附檔的php/html程式，參考所有SQL附檔的資料綱要，加上詳細的繁體中文解釋:
+
+幫我修正附件中的程式，
+資料$d00~$d05為資料集，排序示day , cardnumber ，
+表格列是$subrow ，可否設計成$subrow有兩種底色，
+一個是白色，一個是灰色，當day相同，cardnumber不同時，
+$subrow的底色變更，兩種底色輪迴，請幫我這樣的php程式
+
+
+可以啟動抓圖，
+但是目前這功能不見了，
+如何重新設定按鍵：win鍵+shift鍵+S鍵，
+我在windows11版本中，
+以往用win鍵+shift鍵+S鍵，
+用Fn+win鍵 可以開關win鍵功能
+	
+請用繁體詳細介紹PHP語言的背景、語言特色、 用途、功能與架構
+
+COPY & PASTE
+複製與貼上
+  流程圖
+BMduino_RelayControlled_from_MQTT程式流程圖
+BMduino_RelayControlled_from_MQTT
+
+幫我將附件中的程式，乃是php & html & javascript 語言攥寫的程式，加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，加到原來程式之開頭為其註解區塊。
+
+幫我將附件中的程式，乃是Arduino C語言攥寫的程式，加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，加到原來程式之開頭為其註解區塊。
+
+幫我將附件中的程式，乃是Python 語言 3.x 版攥寫的程式，加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，加到原來程式之開頭為其註解區塊。
+
+幫我將附件中的程式，乃是MicroPython 語言，
+使用Thonny 工具攥寫的程式，
+加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，
+加到原來程式之開頭為其註解區塊。
+
+
+
+我在附檔中有Arduino C語言攥寫的程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+ 
+
+
+我在附檔中有Python程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我在附檔中有PHP與HTML與Javascript程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+
+
+我在附檔中有PHP與HTML與Javascript程式碼，
+此程式是由courseadd.php在submit之後，將資料傳到courseadddb_OK.php後更新課程資料檔(allcourse)，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我在附檔中有PHP與HTML與Javascript程式碼，
+此程式是由courseedt.php在submit之後，將資料傳到courseedtdb_OK.php後更新課程資料檔(allcourse)，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我在附檔中有PHP與HTML與Javascript程式碼，
+此程式是由studentedt.php在submit之後，將資料傳到studentedtdb_OK.php後學生學號卡號表(student)，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+
+
+
+
+我在附檔中有SQL程式碼，主要是建立一個資料表，
+並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製UML的ER MODAL 流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是index.php主程式，其餘都是這個index.php主程式include或連接或連結之網頁，
+請幫我以index.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是coursenewmemberadd.php主程式，其餘都是這個coursenewmemberadd.php主程式include或連接或連結之網頁，
+請幫我以coursenewmemberadd.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是studentadd.php主程式，其餘都是這個studentadddb_OK.php主程式action submit連結之網頁，
+請幫我以studentadd.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+新增、編輯、刪除、啟動、暫停
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是listallstudent.php主程式，按下刪除資料後轉向到studentdel.php程式，進行刪除學生學號卡號表(student)指定ID的資料，，
+再回到listallstudent.php主程式
+請幫我以再回到listallstudent.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是listallstudent.php主程式，
+按下"啟動"按鈕資料後轉向到studentact.php程式，變更學生學號卡號表(student)指定ID的資料的status欄位資料，
+按下"暫停"按鈕資料後轉向到studentstop.php程式，變更學生學號卡號表(student)指定ID的資料的status欄位資料，
+按下"停用"按鈕資料後轉向到studentinvalid.php程式，變更學生學號卡號表(student)指定ID的資料的status欄位資料，
+再回到listallstudent.php主程式
+請幫我以再回到listallstudent.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 setactivecourse.php主程式，
+其內有所有按鈕：新增讀卡機(activedeviceadd.php)、設定課程機器(setdeviceactive.php)、啟動(setactivedevicework.php)、停用(setactivedevicestop.php)、作廢(setactivedeviceinvalid.php)、刪除(delactivedevice.php)
+所有按鈕完成後，都會回到 setactivecourse.php主程式，
+
+請幫我以再回到 setactivecourse.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 activedeviceadd.php主程式，
+按下"新增"按鈕資料後轉向到 activedeviceadd_OK.php程式，更新欄位資料到資料庫，
+再回到 setactivecourse.php.php主程式
+請幫我以activedeviceadd.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 setdeviceactive.php主程式，
+按下"新增"按鈕資料後轉向到 setdeviceactivedb.php程式，更新欄位資料到資料庫，
+再回到 setactivecourse.php.php主程式
+請幫我以 setdeviceactive.php主程式為階層關係圖之最高階的元件，其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 setactivecourse.php主程式，
+按下"啟動"按鈕資料後轉向到 setactivedevicework.php程式，更新欄位資料到資料庫，
+按下"停用"按鈕資料後轉向到 setactivedevicestop.php程式，更新欄位資料到資料庫，
+按下"作廢"按鈕資料後轉向到 setactivedeviceinvalid.php程式，更新欄位資料到資料庫，
+再回到 setactivecourse.php主程式
+請幫我以 setdeviceactive.php主程式為階層關係圖之最高階的元件，
+流程解釋僅限於"啟動"按鈕、"停用"按鈕、"作廢"按鈕三個按鈕內的流程。
+其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+流程圖內所有文字必須要為繁體中文，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 attendmgr.php主程式，
+按下"線上點名"按鈕資料後轉向到 onlineattendadd.php程式，更新欄位資料到資料庫，
+按下"線上點名編修"按鈕資料後轉向到 courseattendedt.php程式，更新欄位資料到資料庫，
+按下"補錄曠課"按鈕資料後轉向到 courseattendabsent.php程式，更新欄位資料到資料庫，
+按下"刪除點名資料"按鈕資料後轉向到 courseattenddel.php程式，更新欄位資料到資料庫，
+再回到 attendmgr.php主程式
+請幫我以 attendmgr.php主程式為階層關係圖之最高階的元件，
+流程解釋僅限於"啟動"按鈕、"停用"按鈕、"作廢"按鈕三個按鈕內的流程。
+其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+流程圖內所有文字必須要為繁體中文，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 onlineattendadd.php主程式，
+按下"全部出席"按鈕資料後轉向到 addattendall.php程式，更新欄位資料到資料庫，
+按下"更新資料"按鈕資料後轉向到 updateattend.php程式，更新欄位資料到資料庫，
+再回到 attendmgr.php主程式
+請幫我以 onlineattendadd.php主程式為階層關係圖之最高階的元件，
+流程解釋僅限於主程式內所有按鈕內的流程。
+其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+流程圖內所有文字必須要為繁體中文，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+我在許多附檔中有PHP與HTML與Javascript程式碼，
+主要的程式是 courseattendedt.php主程式，
+按下"更新資料"按鈕資料後轉向到 updateattend.php程式，更新欄位資料到資料庫，
+再回到 attendmgr.php主程式
+請幫我以 courseattendedt.php主程式為階層關係圖之最高階的元件，
+流程解釋僅限於主程式內所有按鈕內的流程。
+其餘檔案以組織圖下屬方式，
+繪出其上下、左右之階層關係圖。
+流程圖內所有文字必須要為繁體中文，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製階層關係圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的階層關係圖
+並讓我下載draw.io格式的階層關係圖，提供下載XML格式內容檔案嗎？
+
+
+
+
+我用的是繁體中文的excel 2019版本，
+我的xls檔案，在儲存格內輸入公式，
+不會運算出結果，
+只當作純文字顯示,
+如何解決
+
+新增、編輯、刪除、啟動、暫停
+
+
+
+請用流程圖繪出
+PHP 的運作流程，並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+參考listallstudent.php， 參考"allcourse_schema.sql"檔案中allcourse資料表，
+修改listallstudent.php為使用allcourse資料表的欄位，來顯示相同概念的畫面的資料表，
+改好為"listallcourse.php"，讓我畫面複製與下載
+
+攥寫"listallstudent.php"中的"新增"按鈕功能，
+攥寫"courseadd.php"，其程式架構參考"studentadd.php"，
+但是對應的資料表，請參考"allcourse_schema.sql"檔中allcourse資料表的schema，
+重新針對allcourse資料表的schema修正畫面所有必須要的輸入資料，
+但是欄位:"attendancetime"，"startdatetime"，"lastAttendancetime"，"arrivinglatetime"，"enddatetime"是time的資料型態，24小時制的HH:MM:SS格式，請再輸入這些欄位時，
+固定格式，
+還有欄位:mac，為AA:AA:AA:AA:AA:AA的格式，"A"表0-9，'A'-'F'，全部必須大寫英文，
+請再輸入欄位:mac時，固定這個要求格式，
+注意，新增資料時，要先檢查courseid資料是否已存在allcourse資料表，如果不存在才可以新增資料，
+請幫我寫出courseadd.php
+
+修改"courseadd.php"，
+檢查"courseid"+"weekday" 已存在allcourse資料檔且相同時，
+會出現"重複課程代號"警示對話窗，
+在按下該對話窗的"確定"按鈕後，
+回到courseadd.php編輯畫面，
+但是清掉courseid內容，
+如果courseid內容為空白，
+重複上面行為，
+但警示對話窗出現出現"課程代號不可以空白"，行為一樣，
+請幫我修改這一隻程式
+
+參考上面所有程式
+修改"courseadddb_OK.php"，
+檢查"courseid"+"weekday" 已存在allcourse資料檔且相同時，
+不新增資料，其他照舊
+請幫我修改這一隻程式
+
+
+
+修改"courseadd.php"，
+檢查"courseid"已存在allcourse.courseid有相同時，
+會出現"重複課程代號"警示對話窗，
+在按下該對話窗的"確定"按鈕後，
+回到courseadd.php編輯畫面，
+但是清掉courseid內容，
+如果courseid內容為空白，
+重複上面行為，
+但警示對話窗出現出現"課程代號不可以空白"，行為一樣，
+請幫我修改這一隻程式
+
+修正"courseadd_OK.php"，執行完後，回到listallcourse.php
+
+請參考上傳的dataadd.php(雲端資料代理人)，
+這隻"雲端資料代理人"，原來是使用dhtdata資料表(參考：dhtdata_schema.sq)，
+將傳入的MAC,T,H轉入dhtdata資料表的MAC,temperature,humidity三個欄位，
+新的功能是只需要傳入的MAC,L轉入lux資料表的MAC,luxvalue二個欄位，
+請根據新的需求與欄位幫我修改為新的dataadd.php(雲端資料代理人)。
+
+請參考上傳的devicelist.php(雲端資料管理)，
+ 參考上傳的listforMAC.php(雲端明細資料管理)
+ 開發新的listforMAC.php(雲端明細資料管理)
+這隻“雲端明細資料管理”，
+原來是使用dhtdata資料表(參考：dhtdata_schema.sq)使用dhtdata資料表，
+在新的devicelist.php點選Device Detail(詳細每一筆資料)後，
+傳入MAC參數，進行listforMAC.php(雲端明細資料管理)
+新顯示資料、根據亮度感測表(lux_Schema.sql)，
+亮度感測表(lux_Schema.sql)，比對舊程式(dhtdata資料表)，
+更新亮度感測表(lux_Schema.sql)對應欄位，
+但是原來dhttitle()部分要改為luxtitle()，
+請根據新的需求與欄位幫我修改為新的新的listforMAC.php(雲端明細資料管理) 。
+
+請參考dataadd.php，使用其iotcnn.php，
+請保留與使用下列程式(在iotcnn.php)
+include("../Connections/iotcnn.php");
+// 呼叫自訂的 Connection() 函式，建立資料庫連線，回傳的連線物件存放在 $link
+$link = Connection();
+使用$link來建立資料庫連接。
+本程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用dhtdata資料表(參考：dhtdata_schema.sql)，
+比對欄位MAC=MAC參數，欄位systime >=start參數，欄位systime <=end參數，
+找出資料集為"資料集"，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Temperature": [25.3, 25.4, 25.5],
+   "Humidity":    [60.1, 60.2, 60.3]
+ }
+ 這個json資料 * 欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Temperature → temperature 欄位所有資料的陣列（float）
+Humidity    → humidity 欄位所有資料的陣列（float）
+產生json資料後，回復到瀏覽器畫面
+請幫我完成這隻程式
+
+
+請參考genjsondata.php
+本程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用dhtdata資料表(參考：dhtdata_schema.sql)，
+比對欄位MAC=MAC參數，欄位systime >=start參數，欄位systime <=end參數，
+找出資料集為"資料集"，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Temperature": [25.3, 25.4, 25.5],
+   "Humidity":    [60.1, 60.2, 60.3]
+ }
+ 這個json資料 * 欄位對應說明：
+欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Temperature → temperature 欄位所有資料的陣列（float）
+Humidity    → humidity 欄位所有資料的陣列（float）
+請利用lux資料表(參考：lux_schema.sql)，
+產生上面json資料，但是json修改為下列方式。
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Lux → luxvalue 欄位所有資料的陣列（float）
+
+產生json資料後，回復到瀏覽器畫面
+請幫我完成這隻程式
+--------------
+我得WINDOWS11 系統，有時候使用WIN鍵+Shift鍵+S，可以出現抓圖功能，但是常常不見，有辦法修正嗎
+
+
+------------------
+
+請參考 showjsontable.php(顯示json資料)，
+這一支"顯示json資料"為畫面產生MAC的select box，
+另外是時間開始start與結束end，為比較systime的程式，
+但是這一支程式運用genjsondata.php?MAC=裝置MAC編號內容=&start內容&end內容，
+這一支genjsondata.php程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用dhtdata資料表(參考：dhtdata_schema.sql)，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Temperature": [25.3, 25.4, 25.5],
+   "Humidity":    [60.1, 60.2, 60.3]
+ }
+ 這個json資料 * 欄位對應說明：
+欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Temperature → temperature 欄位所有資料的陣列（float）
+Humidity    → humidity 欄位所有資料的陣列（float）
+
+我希望在按下"查詢資料"按鈕後，增加一個新功能：
+新功能如下：
+產生三個圖表，
+產生在顯示資料表上方，
+每一個圖表的圖例都要顯示在圖表曲線上方，
+最上方需要顯示圖表特性名稱+裝置編號與時間區間：
+
+第一個圖表如下：
+1.產生第一個溫度Temperature的CHART圖表，資料軸有五個，
+第一個曲線使用josn資料.Temperature的資料，繪製出溫度曲線圖，使用實體線段
+第二個曲線使用josn資料.Temperature的資料平均，繪製出溫度曲線圖，使用Dash-line線段
+第三個曲線使用josn資料.Temperature的資料最大值，繪製出溫度曲線圖，使用實體線段，採用最高值警示的顏色
+第四個曲線使用josn資料.Temperature的資料最小值，繪製出溫度曲線圖，使用實體線段，採用最低值警示的顏色
+第五個曲線使用josn資料.Temperature的資料Median，繪製出溫度曲線圖，使用實體線段，採用合適中位數的顏色
+
+第二個圖表如下：
+參考第一個圖表，所有資料改為josn資料.Humidity
+所有繪圖曲線線段的顏色於不同於第一個圖表
+
+第三個圖表如下：
+把第一個圖表+第二個圖表，產生在同一張圖上
+所有繪圖曲線線段的顏色於不同於第一個圖表與第二個圖表
+
+請幫我完成這隻程式
+---
+
+請參考 chartwithdate1.php，
+這一支"顯示json資料"為畫面產生MAC的select box，
+另外是時間開始start與結束end，為比較systime的程式，
+但是這一支程式運用genjsondata.php?MAC=裝置MAC編號內容=&start內容&end內容，
+這一支genjsondata.php程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用dhtdata資料表(參考：dhtdata_schema.sql)，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Temperature": [25.3, 25.4, 25.5],
+   "Humidity":    [60.1, 60.2, 60.3]
+ }
+ 這個json資料 * 欄位對應說明：
+欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Temperature → temperature 欄位所有資料的陣列（float）
+Humidity    → humidity 欄位所有資料的陣列（float）
+
+我希望在按下"查詢資料"按鈕後，增加一個"下載EXCEL"的按鈕：
+新功能如下：
+希望將產生的json資料，
+轉成excel的資料檔提供下載，
+下載的excel的資料檔之預設檔名為資料表英文名稱+YYYYMMDD.xls的名稱
+在按下後，以目前產生的json資料，轉成excel的資料檔，提供下載。
+請幫我完成這隻程式
+
+--------------
+請參考 chartwithdate2.php，
+我希望在"下載EXCEL"按鈕後，增加一個"列印圖表與資料"的按鈕：
+在按下"列印圖表與資料"的按鈕後，新功能如下：
+希望將產生的所有圖表與顯示資料的表格內容，
+透過作業系統的列印功能，可以列印所有圖表與顯示資料的表格內容到列表機，
+但是不能直接列印到列表機，
+要出現列印對話盒，讓使用者選取列表機後，列印圖表與資料，
+請幫我完成這隻程式
+
+
+
+
+請參考 showjsontable.php(顯示json資料)，
+這一支"顯示json資料"為畫面產生MAC的select box，
+另外是時間開始start與結束end，為比較systime的程式，
+但是這一支程式運用genjsondata.php?MAC=裝置MAC編號內容=&start內容&end內容，
+這一支genjsondata.php程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用lux資料表(參考：lux_schema.sql)，
+比對欄位MAC=MAC參數，欄位systime >=start參數，欄位systime <=end參數，
+找出資料集為"資料集"，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Lux": [25.3, 25.4, 25.5]
+ }
+ 這個json資料 * 欄位對應說明：
+欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Lux → luxvalue 欄位所有資料的陣列（float）
+
+請利用lux資料表(參考：lux_schema.sql)，
+產生上面json資料，但是json修改為下列方式。
+根據原來的showjsontable.php，
+但是這一支原來使用dhtdata資料表(參考：dhtdata_schema.sql)，
+請利用lux資料表(參考：lux_schema.sql)，
+更新顯示資料表格為lux資料表對應資料欄位。
+還有原來的dhtchatrttitle()需要全部更新為luxchatrttitle()，
+請幫我完成這隻程式
+
+
+
+，乃是php & html & javascript 語言攥寫的程式，加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，加到原來程式之開頭為其註解區塊。
+
+
+
+我在附檔中有資料庫的資料表的Table Schema之SQL 檔，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我使用使用draw.io繪製的程式，版本為V28.2.8的流程圖，如何使用資料表的schema的SQL檔案，來自動產生使用draw.io繪製的程式，版本為V28.2.8的流程圖的ERDiagram的Entity
+
+我要插入student 表格， 資料來自nfccheck表格，另student.studentcard=nfccheck.rfidKey，student.schoolid=nfccheck.rfidKey,student.cname=nfccheck.rfidKey,,student.status=work。
+這樣的SQL為何
+
+這裡有一個表格為student， 
+請幫我更新欄位cname為AI產生較為常見的名字，
+ename則為cname的英文名字，請產生對應的SQL資料
+
+幫我改listallstudent.php，
+把在"刪除"的連結與"修改"的連結，
+修改為按鈕，並且submit該按鈕，
+其action的程式與傳入參數都會傳到原來連結的程式id參數依樣
+
+
+
+幫我在"管理"那個表格欄位中，每一列的對應欄位，在最前面加上"新增"按鈕，action=studentadd.php，不入參數。
+在編修後面加上加上"新增"暫停，action=studentstop.php，用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+在暫停後面加上加上"新增"停用，action=studentstop.php，用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+請修改這隻程式
+
+幫我在"管理"那個表格欄位中，每一列的對應欄位，在最前面加上"新增"按鈕，action=studentadd.php，不入參數。
+在編修後面加上加上"新增"暫停，action=studentstop.php，用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+在暫停後面加上加上"新增"停用，action=studentstop.php，用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+請修改這隻程式
+
+幫我在"管理"那個表格欄位中，每一列的對應欄位，在最前面加上"新增"按鈕，action=studentadd.php，不入參數。
+在"暫停"按鈕前面加上加上"啟動"按鈕，action=studentact.php，用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+請修改這隻程式
+
+幫我在"管理"那個表格欄位中，
+在"修改"按鈕後面加上"刪除"按鈕，
+action=studentdel.php，
+用id名字傳入對應該列資料的$d01[$i0的內容當為參數內容。
+但是按下"刪除"按鈕後，要先出現對話盒，
+問使用者是否刪除這個資料，如果使用者按下"確定"後，
+才會真的去執行"studentdel.php"
+請修改這隻程式
+
+參考： genjsondata.php，
+這之程式是傳入MAC、start、end三個參數，
+利用這三個參數，比對bloodoxygen 資料表(參考：bloodoxygen.sql)，
+利用bloodoxygen.MAC == 參數MAC &
+bloodoxygen.systime >= 參數start &
+bloodoxygen.systime <= 參數end ，
+systime為YYYYMMDDhhmmss，為四位年+二位月+二位日+二位小時+二位分鐘+二位秒鐘，不滿位數前補零。
+查詢出"查詢資料表"，
+使用迴圈將"查詢資料表"一筆一筆讀出，
+產生下列json格式，
+{
+  "Device": "246F28248CE0",
+  "Interval": "20200406~20251231",
+  "DateTime": ["092318564","092401485","092402242"],
+  "Oxygen": [97.4,97.4,97.4],
+  "HeartBeat": [83,83,83]
+}
+其意義為下：
+{
+  "Device": 查詢MAC,
+  "Interval": start+"~"+end,
+  "DateTime": systime的MMDDhhmmss所有資料的陣列,
+  "Oxygen": blood所有資料的陣列,
+  "HeartBeat": heartbeat所有資料的陣列
+}
+希望參考genjsondata.php，使用新的dhtdata資料檔(參考：dhtdata_schema.sql)，
+比對相同的欄位，產生上面json資料，但是
+將blood欄位與heartbeat欄位，變更為temperature，其資料Temperature & 變更為humidity，其資料Humidity
+請改寫這樣的程式
+
+
+
+參考： blood2jsonwithdate.php，
+這之程式是呼叫genjsondata.php，
+genjsondata.php這隻程式是傳入MAC、start、end三個參數，
+利用這三個參數，比對 dhtdata資料表(參考：dhtdata_schema.sql)，
+利用dhtdata.MAC == 參數MAC &
+dhtdata.systime >= 參數start &
+dhtdata.systime <= 參數end ，
+systime為YYYYMMDDhhmmss，為四位年+二位月+二位日+二位小時+二位分鐘+二位秒鐘，不滿位數前補零。
+查詢出"查詢資料表"，
+使用迴圈將"查詢資料表"一筆一筆讀出，
+產生下列json格式，
+{
+  "Device": "246F28248CE0",
+  "Interval": "20200406~20251231",
+  "DateTime": ["092318564","092401485","092402242"],
+  "Temperature": [97.4,97.4,97.4],
+  "Humidity": [83,83,83]
+}
+其意義為下：
+{
+  "Device": 查詢MAC,
+  "Interval": start+"~"+end,
+  "DateTime": systime的MMDDhhmmss所有資料的陣列,
+  "Temperature": temperature所有資料的陣列,
+  "Humidity": humidity所有資料的陣列
+}
+希望參考blood2jsonwithdate.php，該程式是使用
+{
+  "Device": "246F28248CE0",
+  "Interval": "20200406~20251231",
+  "DateTime": ["092318564","092401485","092402242"],
+  "Oxygen": [97.4,97.4,97.4],
+  "HeartBeat": [83,83,83]
+}
+希望使用新的dhtdata資料檔(參考：dhtdata_schema.sql)，
+比對相同的欄位，產生上面json資料，但是
+將圖表：將原來使用"Oxygen"與"HeartBeat"產生的圖表，
+請改成"Temperature"與"Humidity"產生的圖表，
+請改寫這樣的程式
+
+
+請用"rfidcardedt.php"，
+依據該程式的邏輯與寫法，
+根student.sql中的student表格，
+參考"allstudentcheck.php"，
+寫一隻呼叫"暫停"按鈕被呼叫的程式，
+把傳入id的內容，
+修改 表格student.id=傳入id的內容，
+修改student.status = suspend， 
+修改這樣的程式給我
+
+
+請用"studentstop.php"，
+依據該程式的邏輯與寫法，
+根student.sql中的student表格，
+參考"allstudentcheck.php"，
+寫一隻呼叫"啟動"按鈕被呼叫的程式，
+把傳入id的內容，
+修改 表格student.id=傳入id的內容，
+修改student.status = work， 
+修改這樣的程式給我
+
+
+請用"studentstop.php"，
+依據該程式的邏輯與寫法，
+根student.sql中的student表格，
+參考"allstudentcheck.php"，
+寫一隻呼叫"啟動"按鈕被呼叫的程式，
+把傳入id的內容，
+修改 表格student.id=傳入id的內容，
+修改student.status = work， 
+修改這樣的程式給我
+
+請用"studentstop.php"，
+依據該程式的邏輯與寫法，
+根student.sql中的student表格，
+參考"allstudentcheck.php"，
+寫一隻呼叫"啟動"按鈕被呼叫的程式，
+把傳入id的內容，
+修改 表格student.id=傳入id的內容，
+修改student.status = work， 
+修改這樣的程式給我
+
+請參考"siteadd_OK.php"， 參考student.sql的student表格，
+這之程式是透過"listallstudent.php"中的"新增"按鈕，壓下去之後action=studentadd.php，
+產生的一個新增 student表格的所有欄位資料的新增，但是id欄位屬於自動產生，所以不會出現在畫面中，填寫資料後，最下面有三個按鈕，第一個是"回到總表"按鈕，action=listallstudent.php，
+第二個是"重置表單"按鈕，為重置所有畫面表單的填寫欄位為預設值，
+student表格的status欄位，要用select方式，只能選到enum('work', 'suspend', 'invalid')，
+第三個是"新增"按鈕，會將畫面的輸入欄位新增到student表格，
+新增資料後，自動回到"listallstudent.php"，
+幫我寫這隻程式
+
+請參考"studentadd.php"， 參考student.sql的student表格，
+這之程式是透過"listallstudent.php"中的"修改"按鈕，壓下去之後action=studentedt.php，
+產生的一個修改 student表格的所有欄位資料的修改功能，
+該修改資料必須是跟據修改"按鈕傳入id的value，
+去根據student表格主鍵查詢出的資料，
+取根據student表格主鍵查詢出的資料，
+當作出去，編修畫面所有輸入欄位的預設值，
+但是id欄位屬於自動產生，所以出現在畫面中為lable資料，不能修改，但要獨立一列，
+，填寫資料後，最下面有三個按鈕，第一個是"回到總表"按鈕，action=listallstudent.php，
+第二個是"重置表單"按鈕，為重置所有畫面表單的填寫欄位為預設值，
+student表格的status欄位，要用select方式，只能選到enum('work', 'suspend', 'invalid')，
+且這個欄位資料預設值要根據上面查詢出來的對應欄位資料內容，
+第三個是"更新"按鈕，會將畫面的輸入欄位跟新到student表格，
+以跟據修改"按鈕傳入id的value為主鍵來更新其他欄位資料。
+更資料後，自動回到"listallstudent.php"，
+幫我寫這隻程式
+
+
+請參考"studentadd.php"， 參考student.sql的student表格，
+這之程式是透過"listallstudent.php"中的"修改"按鈕，壓下去之後action=studentedt.php，
+產生的一個修改 student表格的所有欄位資料的修改功能，
+該修改資料必須是跟據修改"按鈕傳入id的value，
+去根據student表格主鍵查詢出的資料，
+取根據student表格主鍵查詢出的資料，
+當作出去，編修畫面所有輸入欄位的預設值，
+
+
+
+請參考"studentadd.php"， 參考student.sql的student表格，
+這之程式是透過"listallstudent.php"中的"刪除"按鈕，
+如許對話窗選擇確定後，
+請寫一隻"studentdel.php"，
+該刪除資料必須是跟據"刪除"按鈕傳入id的value，
+去根據student表格主鍵=傳入id的value，
+去student表格進行刪除資料。
+刪除資料完成後，
+更新資料後，自動回到"listallstudent.php"，
+幫我寫這隻程式
+
+請參考"courseadd.php"， 參考allcourse_schema.sql的allcourse表格，
+這之程式是透過"listallcourse.php"中的"修改"按鈕，
+請參考"courseadd.php"，請寫一隻courseedt.php
+根據傳入的id的value，
+去根據allcourse表格主鍵=傳入id的value，
+去allcourse表格進行查詢資料，如果有資料存在唯一一筆。
+參考"courseadd.php"，將它變成"編輯"資料,
+但是allcourse表格的id與courseid兩個欄位只能顯示內容，不能編修，
+所以更新的時候也不需要更新這個資料courseid欄位，
+按下"更新"按鈕後，
+根據傳入id的value，更新畫面輸入資料對應allcourse表格對應資料欄位，
+到自動回到"listallcourse.php"
+
+請參考"courseadd.php"， 參考allcourse_schema.sql的allcourse表格，
+這之程式是透過"listallcourse.php"中的"修改"按鈕，
+請參考"courseadd.php"，請寫一隻courseedt.php
+根據傳入的id的value，
+去根據allcourse表格主鍵=傳入id的value，
+去allcourse表格進行查詢資料，如果有資料存在唯一一筆。
+參考"courseadd.php"，將它變成"編輯"資料,
+但是allcourse表格的id與courseid兩個欄位只能顯示內容，不能編修，
+所以更新的時候也不需要更新這個資料courseid欄位，
+按下"更新"按鈕後，
+根據傳入id的value，更新畫面輸入資料對應allcourse表格對應資料欄位，
+去掉檢核courseid的功能，去掉對應的ajax程式，
+到自動回到"listallcourse.php"
+
+
+
+請參考"studentadddb_OK.php"， 參考student.sql的student表格，
+這之程式是透過"listallstudent.php"中的"刪除"按鈕，
+如許對話窗選擇確定後，
+請寫一隻"studentdel.php"，
+該刪除資料必須是跟據"刪除"按鈕傳入id的value，
+去根據student表格主鍵=傳入id的value，
+去student表格進行刪除資料。
+刪除資料完成後，
+更新資料後，自動回到"listallstudent.php"，
+幫我寫這隻程式
+
+參考附件中的圖片，幫我產生一個800*600的圖，
+
+主要是校園點名系統相關概念的圖，
+
+希望有學生透過刷卡來進行點名的行為
+
+請參考"studentdel.php"， 參考allcourse_schema.sql的allcourse資料表，
+這之程式是透過"listallcourse.php"中的"刪除"按鈕，
+如許對話窗選擇確定後，
+請寫一隻"coursedel.php"，
+該刪除資料必須是跟據"刪除"按鈕傳入id的value，
+去根據sallcourse資料表主鍵=傳入id的value，
+去allcourse資料表進行刪除資料。
+刪除資料完成後，
+更新資料後，自動回到"listallcourse.php"，
+幫我寫這隻程式
+
+請根據listallsourse.php，
+修改畫面表格中的"管理"欄下，
+每一列在"刪除"按鈕後，
+都增加一個按鈕，
+叫"編修課程修課名單"的按鈕，
+按下這個按鈕，
+並傳入allcourse資料表的id主鍵欄位值到coursemember.php，
+在coursemember.php內會產生一個資料表格，
+資料表格第一列會顯示allcourse.courseid+allcourse.coursename(合併欄位)，4
+第二列開始會根據allcourse.id(上面傳入)到coursemember資料表(參考coursemember_schema.sql)，
+並在到coursemember資料表，透過到coursemember.cid = allcourse.id(上面傳入)，
+找出在coursemember資料表，符合上面查詢後所有資料，
+顯示所有欄位，第二列用每一個欄位的備註，後面再增加一個欄位為管理，
+第三列之後顯示顯示所有欄位，一個欄位對應上面欄位的備註，
+在管理欄位處，加入加選按鈕、退選按鈕、停修按鈕，，
+加選按鈕呼叫coursermemberadd.php，傳入一個參數：allcourse.id，
+退選按鈕呼叫coursermemberstop.php，傳入一個參數：coursemember.id，
+停修按鈕呼叫coursermembersuspend.php，傳入一個參數：coursemember.id，
+請幫我寫這樣一隻程式
+
+
+修改coursemember.php，把第一列顯示列，
+參考第二列資料，
+合併下列：主鍵	課程檔主鍵	學生卡號檔主鍵	學號	中文名字	選課狀態的顯示區為原來合併顯示欄位，
+顯示內容不便，
+在管理上方，
+增加一個按鈕，
+為程式中"加選"按鈕，
+加上一個"加選"按鈕到這裡。
+
+請參考"studentadd.php"， 
+在coursemember.php內，
+參考student_schema.sql的student表格，
+這之程式是透過"listallcourse.php"中資料顯示第一列的"加選"按鈕，
+壓下去之後action=coursenewmemberadd.php，
+產生的一個新增 coursemember表格的所有欄位資料的新增功能，
+id欄位不用輸入，在新增資料的時候，insert SQL也不用產生id欄位的語法，
+coursemember.cid 要使用coursemember.php傳入的id值，
+不可以自行輸入資料，請用id查詢allcourse資料表主鍵，顯示allcourse.courseid +":"+allcourse.coursename+"("+allcourse.id)+")"，
+coursemember.sid 要使用student資料表，顯示student.schoolid +student.cname，
+但是value 是 student.id，
+提供select 下拉式選項讓使用者選取(不可以自行輸入資料)，
+stid不用輸入，stname不用輸入，
+status 用select下拉式選項選，內容為enum('work', 'suspend', 'invalid')
+，填寫資料後，最下面有三個按鈕，第一個是"回到總表"按鈕，action=listallstudent.php，
+第二個是"重置表單"按鈕，為重置所有畫面表單的填寫欄位為預設值，
+student表格的status欄位，要用select方式，只能選到enum('work', 'suspend', 'invalid')，
+且這個欄位資料預設值要根據上面查詢出來的對應欄位資料內容，
+第三個是"更新"按鈕，會將畫面的輸入欄位 新增資料到到coursemember資料表，
+並把傳入的id，一樣傳入coursemember.php為參數，
+更資料後，自動回到"coursemember.php"，
+幫我寫這隻程式
+
+幫我接著寫 coursememberadddb_OK.php 這隻負責寫入資料庫的程式，
+但是在寫入的時候，其coursemember.stid= student.schoolid ，
+其coursemember.stname= student.cname ，資料透過傳過來的coursemember.sid，
+透過student資料表主鍵查詢到的資料填入，
+幫我寫這隻程式
+
+該之程式傳入的'cid'，傳入程式後，應該要透過cid去allcourse資料表煮鍵進行查詢，
+並且如coursemember.php，
+把查到的資料，把allcourse.courseid+":"+allcourse.coursename，
+純顯示在資料上方一列，
+下一列用<hr>來隔開，
+但是"課程"那一列資料不需要顯示，
+其餘相同，
+修改這隻程式
+
+
+在"coursenewmemberadd.php"，學生的資料，由student資料選出來，但是由傳入的cid，
+再產生select資料時，必須判定student.id不存在 coursemember資料表，
+where coursemember.cid  = 傳入的cid，
+在修改這隻程式
+
+修改"coursenewmemberadd.php"，
+在"<select name="sid" id="sid" required="required">"區域中，
+顯示資料加上"("+student.id+")"，
+在修改這隻程式
+
+修改這隻程式，
+在"回到總表"按鈕前，
+加入"加入所有未加選學生"的按鈕，其action="coursenewall.php"，參數為傳入表單的cid
+改好這隻程式後，
+在寫coursenewall.php，參數為傳入表單的cid，透過這隻coursenewall.php，
+將傳入表單的cid寫入coursemember資料表，但是coursemember.cid = 傳入表單的cid，
+插入的所有資料由student資料表取得，查詢條件為 where student.id not in (select cid from coursemember where coursemember.cid = 傳入表單的cid，
+把這些未加入傳入表單的cid課程未加入課程的學生都加入資料檔後，
+再把傳入表單的cid，傳入coursemember.php的參數，並轉址到這隻程式
+
+參考listallcourse.php程式，
+參考"activedevice_schema.sql， 找到activedevice資料表，
+找出activedevice資料表所有資料，
+顯示在顯示的資料表格，
+顯示資料表格第一列合併欄位，合併欄位為activedevice資料表欄位數總和，
+右邊顯示一個欄位，裡面置入一個新增讀卡機，action=activedeviceadd.php，不傳參數，
+第二列顯示欄位請參考activedevice資料表每一個欄位的備註名稱，
+第二列除了上面欄位，增加一個管理的欄位，
+第三列以上請顯示activedevice資料表所有資料的於對應第二列的欄位名稱，
+第三列的管理，請顯示
+1.增加"設定課程機器"按鈕，action=setactivedevice.php，傳入參數MAC，為當列的MAC欄位的資料內容，
+2.增加"停用"按鈕，action=setactivedevicestop.php，傳入參數MAC，為當列的MAC欄位的資料內容，
+3.增加"作廢"按鈕，action=setactivedeviceinvalid.php，傳入參數MAC，為當列的MAC欄位的資料內容，
+4.增加"刪除"按鈕，action=delactivedevice.php，傳入參數MAC，為當列的MAC欄位的資料內容，
+請協助寫出這隻程式，命名為：setactivecourse.php
+
+
+參考：setactivecourse.php，按下"設定課程機器"按鈕，傳入參數，
+建立一隻程式，參考：courseadd.php，
+這隻程式名稱為setactivedevice.php，
+為建立一個新增資料的表單，欄位參考activedevice_schema.sql內的activedevice資料表欄位，
+以activedevice資料表每一個欄位的備註為label提示文字，對應輸入資料為對應欄位，
+mac輸入欄位其輸入格式為AA:AA:AA:AA:AA:AA的格式，"A"表0-9，'A'-'F'，全部必須大寫英文，
+請再輸入欄位:mac時，固定這個要求格式，
+這個欄位不可以為空白或所有都是空白文字(space char)，
+cid輸入欄位必須為select 下拉式選項，
+資料來自allcourse資料表(參考allcourse_schema.sql)，
+select的值為allcourse.id，顯示內容為courseid+":"+coursename+"("+id+")"，
+只能透過選擇來填入資料，不可以手動輸入資料，
+courseid輸入欄位不可以輸入，
+在cid輸入欄位在select到之後，
+更新其顯示內容為courseid，
+本欄位只被更新，不可輸入，
+本欄位必須加入隱藏欄位，
+再新增 activedevice資料表，
+用這個隱藏欄位為插入欄位資料。
+coursename輸入欄位不可以輸入，
+在cid輸入欄位在select到之後，
+更新其顯示內容為coursename，
+本欄位只被更新，不可輸入，
+本欄位必須加入隱藏欄位，
+再新增 activedevice資料表，
+用上面隱藏欄位為插入對應欄位資料，
+status輸入欄位不可以輸入，
+在cid輸入欄位使用select下拉式選項，
+內容參考：enum('work', 'suspend', 'invalid')，
+，填寫資料後，最下面有三個按鈕，第一個是"回到總表"按鈕，action=setactivecourse.php，
+第二個是"重置表單"按鈕，為重置所有畫面表單的填寫欄位為預設值，
+且這個欄位資料預設值要根據上面查詢出來的對應欄位資料內容，
+第三個是"新增"按鈕，會將畫面的輸入欄位新增資料到activedevice資料表，
+但是這隻"新增"按鈕的 action的程式，進入之後，以mac欄位，如果不存在，
+則為新增資料，如果資料存在，則使用update方式更新，以mac欄位為條件，
+更新其他輸入欄位到activedevice資料表對應的其他欄位，
+更資料後，自動回到"setactivecourse.php"，
+幫我寫這隻程式
+
+
+這隻程式在submit之後，會action=activedeviceadd_OK.php，
+但是這隻"新增"按鈕的 action的程式，進入之後，以mac欄位，如果不存在，
+則為新增資料，如果資料存在，則使用update方式更新，以mac欄位為條件，
+更新其他輸入欄位到activedevice資料表對應的其他欄位，
+更資料後，自動回到"setactivecourse.php"，
+幫我寫這隻程式
+
+參考setactivecourse.php，在顯示表格資料列，
+在"設定課程機器"按鈕下，其action=setdeviceactive.php，參數mac欄位，
+該程式會連結到"setdeviceactive.php"，這隻程式請參考：activedeviceadd.php，
+根據這隻"activedeviceadd.php"，改寫為setdeviceactive.php，
+setdeviceactive.php程式透過傳入的mac，查詢activedevice資料表(參考activedevice_schema.sql)，
+以傳入mac參數，查詢activedevice資料表主鍵找請參考 showjsontable.php(顯示json資料)，
+這一支"顯示json資料"為畫面產生MAC的select box，
+另外是時間開始start與結束end，為比較systime的程式，
+但是這一支程式運用genjsondata.php?MAC=裝置MAC編號內容=&start內容&end內容，
+這一支genjsondata.php程式會傳入MAC參數,start參數,end參數共三個字串參數，
+程式會使用lux資料表(參考：lux_schema.sql)，
+比對欄位MAC=MAC參數，欄位systime >=start參數，欄位systime <=end參數，
+找出資料集為"資料集"，
+透過"資料集"產生下列json資料，
+{
+   "Device": "246F28248CE0",
+   "Interval": "20200406~20251231",
+   "DateTime": ["09231856","09240148","09240224"],
+   "Lux": [25.3, 25.4, 25.5]
+ }
+ 這個json資料 * 欄位對應說明：
+欄位對應說明：
+Device      → 查詢參數 MAC
+Interval    → start + "~" + end
+DateTime    → systime 取 MMDDhhmmss（10 碼）的陣列
+Lux → luxvalue 欄位所有資料的陣列（float）
+
+請利用lux資料表(參考：lux_schema.sql)，
+產生上面json資料，但是json修改為下列方式。
+根據原來的showjsontable.php，
+但是這一支原來使用dhtdata資料表(參考：dhtdata_schema.sql)，
+請利用lux資料表(參考：lux_schema.sql)，
+更新顯示資料表格為lux資料表對應資料欄位。
+還有原來的dhtchatrttitle()需要全部更新為luxchatrttitle()，
+請幫我完成這隻程式出資料後，並存入mac的隱藏欄位，但顯示在畫面上，但不能編輯，
+將activedevice資料表的mac欄位顯示在畫面上，
+其他輸入欄位的預設資料值，已找到的activedevice資料表對應的欄位內容為主，
+將"新增"按鈕改成"更新資料"，action=setdeviceactivedb_OK.php，
+在setdeviceactivedb_OK.php中，以mac的隱藏欄位為activedevice資料表進行主鍵查詢，
+找activedevice資料表找到資料後，以activedeviceadd.php畫面輸入的資料，
+更新activedevice資料表非主鍵之外的所有欄位，
+完成後，請轉址到：setactivecourse.php
+
+
+參考：setactivecourse.php，在"停用"按鈕下，action=setactivedevicestop.php
+，攥寫"setactivecourse.php"，
+setactivecourse.php 程式接收mac欄位為參數，
+透過這個參數，針對activedevice資料表主鍵查詢後，
+找到資料後，更新activedevice資料表的status欄位為'suspend'，
+執行後，請轉址到：setactivecourse.php
+
+修改:coursemember.php，
+在"退選"按鈕前，加入"重新加選"按鈕，action=setactivedeviceact.php
+但是前一欄位的"選課狀態"，如果是'work'， 則出現警示視窗，提示"該學生已選課"，
+否則，在非'work'選課狀態，則轉向到action=setactivedeviceact.php，
+並傳入id為coursemember.id與coursemember.cid為參數，
+請協助修改此程式
+
+請參考:coursemember.php，在按下"重新加選"，並確定action=setactivedeviceact.php，
+傳入id為coursemember.id為參數，
+請幫我寫一隻程式setactivedeviceact.php，
+透過傳入的參數值:coursemember.id，找尋coursemember資料檔主鍵，
+找到這一筆資料後，更新該筆資料coursemember.status = 'work'，
+更新完畢後，不用出現提示視窗，
+並轉址到coursemember.php，
+並傳入coursemember.cid為參數讓他可以完整回到coursemember.php並回到之前的課程
+
+==>
+請參考:coursemember.php，
+在按下"重新加選"，並確定action=setactivedeviceact.php，
+傳入coursemember.id為參數，
+如果該筆資料的status='work'，請出現對話窗，顯示內容為"該課程已經選課"，並不會啟動action，
+如果該筆資料的status!= 'work'，請出現對話窗，顯示內容為"確定要重新選課嗎?
+"，如果使用者選擇"確定"，會啟動action，其他選項不會啟動action。
+
+在按下"退選"，並確定action=coursermemberstop.php，
+如果該筆資料的status='invalid'，請出現對話窗，顯示內容為"該課程已經退選"，並不會啟動action，
+如果該筆資料的status!= 'invalid'，請出現對話窗，顯示內容為"確定要退選課程嗎?
+"，如果使用者選擇"確定"，會啟動action，其他選項不會啟動action。
+
+在按下"停修"，並確定action=coursemembersuspend.php，
+如果該筆資料的status='suspend'，請出現對話窗，顯示內容為"該課程已經停修"，並不會啟動action，
+如果該筆資料的status!= 'invalid'，請出現對話窗，顯示內容為"確定要停修課程嗎?
+"，如果使用者選擇"確定"，會啟動action，其他選項不會啟動action。
+
+上面三隻程式都必須傳入二個參數，
+第一個參數為id為coursemember.id，
+第二個參數為coursemember.cid為參數
+
+
+請幫我寫一隻程式setactivedeviceact.php，
+透過傳入的參數值:coursemember.id，找尋coursemember資料檔主鍵，
+找到這一筆資料後，更新該筆資料coursemember.status = 'work'，
+更新完畢後，不用出現提示視窗，
+並轉址到coursemember.php，
+並傳入coursemember.cid為參數讓他可以完整回到coursemember.php並回到之前的課程
+
+
+
+請參考:coursemember.php，在按下"退選"，並確定action=coursermemberstop.php，
+傳入id為coursemember.id為參數，
+請幫我寫一隻程式coursermemberstop.php，
+透過傳入的參數值:coursemember.id，找尋coursemember資料檔主鍵，
+找到這一筆資料後，更新該筆資料coursemember.status = 'invalid'，
+更新完畢後，不用出現提示視窗，
+並轉址到coursemember.php，
+並傳入coursemember.cid為參數讓他可以完整回到coursemember.php並回到之前的課程
+
+請參考:coursemember.php，在按下"停修"，並確定action=coursemembersuspend.php，
+傳入id為coursemember.id為參數，
+請幫我寫一隻程式 coursemembersuspend.php，
+透過傳入的參數值:coursemember.id，找尋coursemember資料檔主鍵，
+找到這一筆資料後，更新該筆資料coursemember.status = 'suspend'，
+更新完畢後，不用出現提示視窗，
+並轉址到coursemember.php，
+並傳入coursemember.cid為參數讓他可以完整回到coursemember.php並回到之前的課程
+
+
+請參考:coursemember.php，在按下"重新加選"，action=setactivedeviceact.php、
+"退選"action=coursemembersuspend.php、
+"停修"action=coursermemberstop.php，共三的按鈕，
+必須傳入二個參數，
+第一個參數為id為coursemember.id，
+第二個參數為coursemember.cid為參數
+請修改這個程式
+
+
+
+
+參考：setactivecourse.php，在"作廢"按鈕下，action=setactivedevicestop.php
+，攥寫"setactivecourse.php"，
+setactivecourse.php 程式接收mac欄位為參數，
+透過這個參數，針對activedevice資料表主鍵查詢後，
+找到資料後，更新activedevice資料表的status欄位為'invalid'，
+執行後，請轉址到：setactivecourse.php
+
+
+參考：setactivecourse.php，修改這隻程式，
+在"停用"按鈕前，增加一個"啟動"按鈕，action = setactivedevicework.php
+setactivedevicework.php程式接收mac欄位為參數，
+透過這個參數，針對activedevice資料表主鍵查詢後，
+找到資料後，更新activedevice資料表的status欄位為'work'，
+執行後，請轉址到：setactivecourse.php
+
+參考：setactivecourse.php，在"刪除"按鈕下，action=delactivedevice.php
+，攥寫"delactivedevice.php"，
+delactivedevice.php 程式接收mac欄位為參數，
+透過這個參數，針對activedevice資料表主鍵查詢後，
+找到資料後，刪除activedevice資料表的這筆資料，
+執行後，請轉址到：setactivecourse.php
+
+
+參考：listallcourse.php
+找出所有allcourse資料表所有資料，
+顯示每一筆資料，顯示資料如listallcourse.php一樣，
+在"管理"欄位下，每一筆資料，
+1.產生一個"線上點名"按鈕，action=courseattendadd.php，參數傳入allcourse.id，
+2.產生一個"線上點名編修"按鈕，action=courseattendedt.php，參數傳入allcourse.id，
+3.產生一個"刪除點名資料"按鈕，action=courseattenddel.php，參數傳入allcourse.id，
+將上面功能寫成attendmgr.php
+
+
+
+
+
+參考：listallcourse.php
+找出所有allcourse資料表所有資料，
+顯示每一筆資料，顯示資料如listallcourse.php一樣，
+然後每一筆資料會得到allcourse.cid ，針對coursemember資料表，
+讓coursemember.cid= 每一筆資料會得到allcourse.cid查
+
+參考:attendmgr.php，
+在按下"線上點名"會傳入allcourse資料檔的id為參數，
+在按下"線上點名編修"會傳入allcourse資料檔的id為參數，
+在按下"刪除點名資料"會傳入allcourse資料檔的id為參數，
+請修改attendmgr.php
+
+參考:attendmgr.php，
+在按下"線上點名"會傳入allcourse資料檔的id為參數，action=onlineattendadd.php
+請攥寫 onlineattendadd.php，根據傳入的id參數，
+該程式請參考:coursemember.php，
+該程式會include '/c15/campus/commlib.php
+根據傳入的id參數，去coursemember資料檔，與cid欄位比對相等後，
+查詢出:"目前選課清單資料集"，
+並呼叫commlib.php的getdayorder()參數，取會今天日期，已YYYMMDD格式，8個數字代表今天資料，
+為"點名日期變數"，該資料為可輸入與可編輯輸入文字格，內容預設值為getdayorder()，變數為"點名日期"
+再根據 attenddata 資料表，已"點名日期變數"+與cid欄位比對attenddata.sysday + attenddata.cid比對找出目前已經有的資料為"目前已點名資料集"，
+請參考:coursemember.php內容顯示資料表格，第一列仍然是allcourse.courseid+"-"+allcourse.cname為內容
+下一列為資料列
+資料列第一欄為"選擇"提示與check box，
+資料列第二欄為"學生ID"，資料欄為 attenddata.sid，
+資料列第三欄為"學號"，資料欄為:使用"目前選課清單資料集" 的sid， 去student資料主鍵查詢後得到的schoolid來顯示，
+資料列第四欄為"姓名"，資料欄為:使用"目前選課清單資料集" 的sid， 去student資料主鍵查詢後得到的cname來顯示，
+資料列第五欄為"狀態"，資料欄為
+    如果以sid為欄位與"目前已點名資料集"的sid比對後，
+	若資料存在，請將"目前選課清單資料集"的status欄位填入"目前已點名資料集"的status欄位值，
+	若資料存不在，請將"目前選課清單資料集"的status欄位填入"ontime"，
+資料列第五欄要以select方式顯示，其值為'ontime', 'late', 'absent'，對應顯示內容為'出席', '遲到', '缺席'
+目前選課清單資料集資料全部顯示在表格後，
+結束表格顯示
+在表格後加入下列按鈕：
+第一個按鈕為"回到點名管理"，action = attendmgr.php，
+第二個按鈕為"重置"，按下後，清除資料列第一欄為"選擇"為空白(unchecked)，，
+第三個按鈕為"全部出席"，action = addattendall.php，傳入的id參數與"點名日期"為參數，
+第四個按鈕為"更新資料"，action = updateattend.php，傳入的畫面上所有資料，需要把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+上面按鈕除了第二個"重置"按鈕按下後，進行check選擇，並回到原來畫面更新。
+按下第一個按鈕+第三個按鈕+第四個按鈕要轉向到action所轉址的程式
+
+
+ attenddata.sid，
+資料列第二欄為"學生ID"，資料欄為為 attenddata.sid，
+資料列第二欄為"學生ID"，資料欄為為 attenddata.sid，
+
+文字與check box，
+
+參考:attendmgr.php，
+在按下"線上點名"會傳入allcourse資料檔的id為參數，action=onlineattendadd.php
+請攥寫 onlineattendadd.php，根據傳入的id參數，
+該程式請參考:coursemember.php，
+該程式會include '/c15/campus/commlib.php
+根據傳入的id參數，去coursemember資料檔，與cid欄位比對相等後，
+查詢出:"目前選課清單資料集"，
+並呼叫commlib.php的getdayorder()參數，取會今天日期，已YYYMMDD格式，8個數字代表今天資料，
+為"點名日期變數"，該資料為可輸入與可編輯輸入文字格，內容預設值為getdayorder()，變數為"點名日期"
+再根據 attenddata 資料表，已"點名日期變數"+與cid欄位比對attenddata.sysday + attenddata.cid比對找出目前已經有的資料為"目前已點名資料集"，
+請參考:coursemember.php內容顯示資料表格，第一列仍然是allcourse.courseid+"-"+allcourse.cname為內容
+下一列為資料列
+資料列第一欄為"選擇"提示與check box，
+資料列第二欄為"學生ID"，資料欄為 attenddata.sid，
+資料列第三欄為"學號"，資料欄為:使用"目前選課清單資料集" 的sid， 去student資料主鍵查詢後得到的schoolid來顯示，
+資料列第四欄為"姓名"，資料欄為:使用"目前選課清單資料集" 的sid， 去student資料主鍵查詢後得到的cname來顯示，
+資料列第五欄為"狀態"，資料欄為
+    如果以sid為欄位與"目前已點名資料集"的sid比對後，
+	若資料存在，請將"目前選課清單資料集"的status欄位填入"目前已點名資料集"的status欄位值，
+	若資料存不在，請將"目前選課清單資料集"的status欄位填入"ontime"，
+資料列第五欄要以select方式顯示，其值為'ontime', 'late', 'absent'，對應顯示內容為'出席', '遲到', '缺席'
+目前選課清單資料集資料全部顯示在表格後，
+結束表格顯示
+在表格後加入下列按鈕：
+第一個按鈕為"回到點名管理"，action = attendmgr.php，
+第二個按鈕為"重置"，按下後，清除資料列第一欄為"選擇"為空白(unchecked)，，
+第三個按鈕為"全部出席"，action = addattendall.php，傳入的id參數與"點名日期"為參數，
+第四個按鈕為"更新資料"，action = updateattend.php，傳入的畫面上所有資料，需要把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+上面按鈕除了第二個"重置"按鈕按下後，進行check選擇，並回到原來畫面更新。
+按下第一個按鈕+第三個按鈕+第四個按鈕要轉向到action所轉址的程式
+
+
+
+根據onlineattendadd.php，
+修改 onlineattendadd.php，
+資料第一列"選擇"要變成checkbox，
+在unckecd狀態按下checkbox為checked， 
+第二列開始到結束第一欄的checkbox要變成checked
+在ckecd狀態按下checkbox為unchecked， 
+第二列開始到結束第一欄的checkbox要變成unchecked，
+請修改這隻程式
+
+根據 onlineattendadd.php，根據傳入的id參數
+攥寫：addattendall.php，
+根據傳入的id參數與"點名日期"，
+根據傳入的id參數，去coursemember資料檔，與cid欄位比對相等後，
+查詢出:"目前選課清單資料集"，
+為"點名日期變數"，該資料為可輸入與可編輯輸入文字格，內容預設值為getdayorder()，變數為"點名日期"
+再根據 attenddata 資料表，已"點名日期"+與cid欄位比對attenddata.sysday + attenddata.cid比對找出目前已經有的資料為"目前已點名資料集"，
+在根據"目前選課清單資料集"，迴圈找出所有資料，
+每一筆資料比對"目前已點名資料集"，比對attenddata.sysday + attenddata.cid比對
+如果不存在，則在attenddata資料表，插入新資料，attenddata.cid = 傳入的id參數，
+attenddata.sid = 目前選課清單資料集.sid，
+attenddata.sysday = "點名日期"，
+attenddata.systime = getdataorder()，
+attenddata.attendtime =  伺服器目前時間
+attenddata.status = 'ontime'
+如果存在，則在attenddata資料表，更新原來資料，
+attenddata.status = 'ontime'
+請協助更改這個程式
+
+請參考這一個attendmgr.php
+攥寫相同格式的程式:listcoursedata.php
+在這個程式中，會先把allcourse資料表全部找出來，成為"所有課程資料集"，
+再透過迴圈讀取"所有課程資料集"每一筆資料，
+在每一筆資料讀到後，
+選擇attenddata資料檔，利用where條件，讓cid= allcourse.id，
+再利用group by attenddata.sysday 找出這個課程所有的點名資料，
+以群組化每天為一筆資料，找出sysday點名日期與count(*)為筆數，
+並sort by sysday點名日期 從新到就找出資料為"每一個課程點名日期表"，
+並將接續在該課程資料下，將sysday點名日期與count(*)為筆數兩個欄位一筆筆列顯示出來，請根據階層自行合併欄位
+在右邊整個顯示表格最右邊增加一個"管理"，在"每一個課程點名日期表"每一筆右邊，對應管理欄位下，
+增加一個查閱點名明細的超連結程式為qrycourseattend.php，傳入allcourse.id與
+與"每一個課程點名日期表".sysday點名日期為用http get 參數傳入rycourseattend.php
+請協助完成這樣的程式
+
+
+我想要建立create view Vattenddata ，
+利用attenddata資料為主題，attenddata.cid left join 連到allcourse.id，
+attenddata.sid left join 連到student.id，
+並要顯示attenddata的所有欄位，
+也要顯示allcourse資料表的courseid，coursename，startdatetime，enddatetime。
+也要顯示連到student資料表的schoolid ，cname，ename，studentcard。
+產生view檔，儘量保留原來欄位的名字，
+但是欄位備註也要加入comments中，
+請幫我產生這樣的SQL語法
+
+
+-- ============================================================
+-- View: Vattenddata
+-- 功能：以 attenddata 為主，LEFT JOIN allcourse 與 student，
+--       顯示出席資料及相關課程、學生資訊。
+-- 注意：MySQL / MariaDB 的 CREATE VIEW 不支援欄位 COMMENT，
+--       以下以 -- 註解標示各欄位備註。
+-- ============================================================
+
+CREATE OR REPLACE VIEW `Vattenddata` AS
+SELECT
+    -- ---------- attenddata 所有欄位 ----------
+    ad.`id`             AS `id`,             -- 主鍵
+    ad.`cid`            AS `cid`,            -- 課程id主鍵
+    ad.`sid`            AS `sid`,            -- 學生id主鍵
+    ad.`rfidnumber`     AS `rfidnumber`,     -- 學生證RFID卡號
+    ad.`sysday`         AS `sysday`,         -- 點名日期
+    ad.`systime`        AS `systime`,        -- 資料日期時間
+    ad.`attendtime`     AS `attendtime`,     -- 出席時間
+    ad.`status`         AS `status`,         -- 是否遲到
+    ad.`sysdatatime`    AS `sysdatatime`,    -- 系統日期時間
+
+    -- ---------- allcourse 欄位 ----------
+    ac.`courseid`       AS `courseid`,       -- 課程代號
+    ac.`coursename`     AS `coursename`,     -- 課程名稱
+    ac.`startdatetime`  AS `startdatetime`,  -- 上課開始時間
+    ac.`enddatetime`    AS `enddatetime`,    -- 下課時間
+
+    -- ---------- student 欄位 ----------
+    st.`schoolid`       AS `schoolid`,       -- 學號
+    st.`cname`          AS `cname`,          -- 中文名字
+    st.`ename`          AS `ename`,          -- 英文名字
+    st.`studentcard`    AS `studentcard`     -- 學生證卡號
+
+FROM `attenddata` AS ad
+LEFT JOIN `allcourse` AS ac
+       ON ad.`cid` = ac.`id`
+LEFT JOIN `student` AS st
+       ON ad.`sid` = st.`id`;
+
+
+在呼叫:qrycourseattend.php?id=1&sysday=20261009，
+傳入課程id(id)與點名日期(sysday)，
+請參考listforMAC.php，
+查詢view表:Vattenddata(參考:Vattenddata_schema.sql)，
+查詢Vattenddata.cid = 傳入id，
+Vattenddata.sysday = 傳入sysday，
+並以schoolid排序，從小到大，
+產生顯示資料，
+顯示內容為下
+1.courseid
+2.coursename
+3.startdatetime
+4.systime
+5.schoolid
+6.studentcard
+7.cname
+8.systime
+9.status(請依'ontime', 'late', 'absent'轉成'出席', '遲到', '缺席')
+顯示上面資料，
+在顯示資料表表格上方
+增加下列欄位，
+顯示如:listallcourse.php
+課程代號、課程名稱、可開始點名時間、上課開始時間、最後準時點名時間、最後晚到時間、下課時間
+上面資料可以透過傳入id去 allcourse資料表去查詢
+幫我寫這一隻程式
+
+請參考這一個attendmgr.php
+攥寫相同格式的程式:onlineattendadd.php
+在attendmgr.php，使用者按下"線上點名編修"按鈕，
+在這個程式中，會透過傳入的先把allcourse資料表的cid全部找出來，
+選擇attenddata資料檔，利用where條件，讓cid= allcourse.id，
+再利用group by attenddata.sysday 找出這個課程所有的點名資料，
+以群組化每天為一筆資料，找出sysday點名日期與count(*)為"資料筆數"，
+並sort by sysday點名日期 從新到就找出資料為"每一個課程點名日期表"，
+利用select下拉式選項顯示，value=sysday，顯示為sysday+"("+"資料筆數"+")"，
+顯示在點名日期右側的資料(原來是輸入文字資料)，
+然後讀取第一筆select下拉式選項顯示(如果沒有資料，則免下面顯示資料的行為)，
+接下來透過allcourse.id+select下拉式選項的sysday，比對vattenddata資料檔，
+利用where條件，讓vattenddata資料檔.cid = allcourse.id = cid & attenddata資料檔.sysday = select下拉式選項的sysday，
+找出資料為"編修資料"，
+再透過迴圈讀取"編修資料"每一筆資料，
+在每一筆資料讀到後，
+一樣顯示第一欄的checkbox，
+只保留"狀態"欄可以讓使用者可以變更，
+資料列顯示完畢後，下面拿掉"全部出席"按鈕，
+但是"更新資料"按鈕，action=updateattend.php，
+傳入的"編修資料"的check狀態資料陣列，"編修資料"的學生ID資料陣列，"編修資料"的學生狀態資料陣列，
+三個資料傳入updateattend.php，
+需要把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+
+
+參考:onlineattendadd.php，
+修改:onlineattendadd.php，
+把顯示表格資料的資料當作"編修資料"，
+修改"更新資料"按鈕，action=updateattend.php，
+傳入的"編修資料"的check狀態資料陣列，"編修資料"的學生ID資料陣列，"編修資料"的學生狀態資料陣列，
+三個資料傳入updateattend.php，
+需要把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+
+參考:onlineattendadd.php，
+攥寫程式:updateattend.php，
+在傳入的"編修資料"的check狀態資料陣列，"編修資料"的學生ID資料陣列，"編修資料"的學生狀態資料陣列，
+三個資料傳入updateattend.php，
+把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+進入程式資後，參考"全部出席"按鈕的對應程序，將"編修資料"比對check狀態資料陣列內容為checked，
+將"編修資料"的id比對attenddata資料表的主鍵，更新"編修資料"的狀態(status)到attenddata資料表的status，
+完成程式後，轉址回到:attendmgr.php
+
+
+參考:onlineattendadd.php，
+修改:onlineattendadd.php，
+比對"狀態"欄，如果資料存在attenddata資料表中，
+讀出attenddata.status內容，
+必須要當作"狀態"欄的select下拉式選項的預設value，
+請修改這個程式
+
+
+courseattendedt.php
+參考:courseattendedt.php，
+修改:courseattendedt.php，
+比對"編修資料"的"狀態"欄=存在Vattenddata資料表的status，
+讀出Vattenddata資料表的status內容，
+必須要當作"狀態"欄的select下拉式選項的預設value，如ontime=ontime，absent=absent,late=late，
+並把所有資料第一個欄位的選擇的checkbox預設為checked
+請修改這個程式
+
+
+改這個程式，顯示資料必須要排序，依"學號"從小到大排序
+
+
+修改attendmgr.php，.
+把刪除點名資料的action改成action=courseattenddel.php，但是傳入參數改成"線上點名編修"的一樣參數，
+原來會出現對話視窗取消，
+請修改這樣的程式
+
+參考:courseattenddel.php
+修改:courseattenddel.php，
+把"更新資料"按鈕，改為"刪除資料"，actionc後面程式，由"updateattend.php"改為"delattend.php"，傳入參數不變，
+把資料顯示欄位的"狀態"的資料列，把select資料，變成純文字顯示，但顯示'ontime', 'late', 'absent'轉成中文的功能不變，
+請修改這隻程式
+
+
+參考:delattend.php
+修改:delattend.php，
+在傳入的"編修資料"的check狀態資料陣列，"編修資料"的學生ID資料陣列，"編修資料"的學生狀態資料陣列，
+三個資料傳入updateattend.php，
+把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+進入程式後，參考"全部出席"按鈕的對應程序，將"編修資料"比對check狀態資料陣列內容為checked，
+將"編修資料"的id比對attenddata資料表的主鍵，若比對後找到資料，則刪除該筆資料，，
+完成程式後，轉址回到:attendmgr.php
+
+
+參考:onlineattendadd.php，
+修改:onlineattendadd.php，
+在選擇checkbox欄位之後，增加一個主鍵欄位，
+內容當此筆資料存在attenddata資料表內，則顯示attenddata.id，
+不存在則顯示"新增"，
+
+參考devicelist.php，參考這個dhtdata資料表(參考dhtdata_schema.sql)，
+修改這隻程式，讓他完全可以符合dhtdata資料表的data schema的內容。
+
+請幫我修正listforMAC.php，
+針對dhtdata資料表(參考:dhtdata_schema.sql)，這之程式是devicelist.php中，在顯示資料，每一筆資料後面，再點選"Device Detail(詳細每一筆資料)"後，
+用http GET 驅動listforMAC.php，並傳入對應的MAC參數，進入dhtdata資料表進行查詢，
+但是卻發現找不到資料，請修正
+
+
+
+
+
+
+CREATE TABLE `c15`.`coursemember` (`id` INT NOT NULL AUTO_INCREMENT COMMENT '主鍵' , `cid` INT NOT NULL COMMENT '課程檔主鍵' , `sid` INT NOT NULL COMMENT '學生卡號檔主鍵' , `stid` CHAR(12) NOT NULL COMMENT '學號' , `stname` CHAR(20) NOT NULL COMMENT '中文名字' , `status` ENUM(enum('work', 'suspend', 'invalid')) NOT NULL COMMENT '選課狀態' , PRIMARY KEY (`id`)) ENGINE = MyISAM CHARSET=utf8 COLLATE utf8_unicode_ci COMMENT = '課程選課清單';
+
+
+
+
+
+
+我在附檔中有SQL程式碼，主要是建立一個資料表，
+並將其轉換成使用可以在winword使用的資料庫綱要表，
+第一個表格是所有欄位的綱要表，
+第二個表格是資料表的索引綱要表，
+上面兩個表格要在同一個頁面，
+第一個表在上面，表格表頭要有這個資料表的名稱+資料綱要表，
+第二個表在下面，表格表頭要有這個資料表的名稱+索引資料表，
+兩個表格中間要有三列的空白行隔開，
+並把資料庫綱要表整理成 Word 可直接貼上的 HTML 表格語法，
+並提供下載表格內容檔案嗎？
+
+
+我在附檔中有SQL程式碼，主要是建立許多個資料表，
+並將其轉換成使用可以在winword使用的資料庫綱要表，
+每一個不同的資料表，必須對應產生兩個表格之動作，
+第一個表格是所有欄位的綱要表，
+第二個表格是資料表的索引綱要表，
+上面兩個表格要在同一個頁面，
+第一個表在上面，表格表頭要有這個資料表的名稱+資料綱要表，
+第二個表在下面，表格表頭要有這個資料表的名稱+索引資料表，
+兩個表格中間要有三列的空白行隔開，
+不同資料表中間要有六列的空白行與一個<hr>隔開，
+並把資料庫綱要表整理成 Word 可直接貼上的 HTML 表格語法，
+並提供下載表格內容檔案嗎？
+
+
+請使用下列SQL語法，
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製UML的ER MODAL 流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+
+
+
+幫我將下列ESP32 開發板之micropython語言加上詳細的繁體中文註解
+
+附件之中的檔案室 Arduino C語言攥寫的程式，請針對整個程式介紹這個程式的原理、函式介紹與流程，並用繁體中文的進行所有的解釋與說明
+
+
+幫我將下列Arduino C語言，使用詳細的繁體中文，介紹這個程式的原理、函式介紹與流程
+
+幫我將下列Arduino C語言程式加上詳細的繁體中文註解
+
+幫我將附件中的程式，乃是Arduino C語言攥寫的程式，加上詳細的繁體中文註解，
+並將整個程式運作之繁體中文解說，加到原來程式之開頭為其註解區塊。
+
+
+附件之中的檔案室 Arduino C語言攥寫的程式，請針對setup()區塊進行繁體中文的解釋
+
+附件之中的檔案室 Arduino C語言攥寫的程式，請針對loop()區塊進行繁體中文的解釋
+
+
+幫我將下列程式加上詳細的註解
+RFID卡號之雲端卡號資料異動管理篇
+
+幫我將下列PHP語言加上詳細的繁體中文註解
+
+幫我將下列PHP & HTML & Javascript語言加上詳細的繁體中文註解
+
+幫我將下列Python語言加上詳細的繁體中文註解
+幫我將附件中的程式，乃是Python語言攥寫的，請加上詳細的繁體中文註解
+
+
+幫我將下列ESP32單晶片上的MicroPython語言加上詳細的繁體中文註解
+
+請用繁體中文註解介紹『電容式土壤濕度模組』的技術、原理、相關應用、發展領域等等
+
+
+
+BMDuino整合RFID裝置之雲端門禁裝置卡號註銷系統開發篇
+元素	說明
+ 
+Error: MySQL shutdown unexpectedly.
+[mysql] 	This may be due to a blocked port, missing dependencies, 
+[mysql] 	improper privileges, a crash, or a shutdown by another method.
+[mysql] 	Press the Logs button to view error logs and check
+[mysql] 	the Windows Event Viewer for more clues
+[mysql] 	If you need more help, copy and post this
+[mysql] 	entire log window on the forums
+
+BMDuino整合溫溼度感測器之雲端資料庫設計
+	
+BMDuino整合雲端主頁設計
+BMDuino整合RFID卡號之雲端資料庫設計
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image are using BMduino MCU with RFID/NFC reader to 
+design a clouding based Access control management with php, apache,mysql ,
+the materials are in uploading image files.
+封面
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image are using BMduino MCU with RFID/NFC reader to 
+design a display webpage for the pass log list with php, apache,mysql ,
+the materials are in uploading image files.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image are using BMduino MCU with OLED12864 to 
+design a helpful & modulized OLED display modules, functions and testing
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image are using BMduino MCU with  OLED12864 & read temperature & humidity sensor to 
+design a helpful & to read temperature & humidity sensor date and display sensor data on OLED12864
+.
+幫我將下列的php程式，加上詳細的繁體中文註解，
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to a database agent to help IoT-clients anywhere to transmit their sensors data into clouding platform,
+design a helpful & to read temperature & humidity sensor data and to transmit their sensors data into clouding platform,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+
+Can you help me to design a image,which resolution is 1600x1600 pixels.
+The topics of this image is to a database agent to help IoT-clients anywhere to get the temperature & humidity sensor data json doc from clouding platform,
+design a helpful & to get temperature & humidity sensor data and in json doc formt listed bellowing:
+	"Device":"E89F6DE8F3BC",
+	"Datalist":[
+	{"Datetime":"20220101",
+	"Temperature":"23",
+	"Humidity":"23"
+	}
+	]
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '運用物聯網技術於智慧環境應用',
+The main approaches 是運用IOT Technology for 人類環境監控與維護上的各類應用，
+可以幫我設計這一張圖嗎
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '運用AI技術於物聯網技術未來發展契機',
+The main approaches 是運用AI Technology for 未來可以發展或增進物聯網技術的各種領域或機會'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖嗎
+
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '物聯網應用_資料收集器韌體開發',
+The main approaches 是嵌入式系統開發技術於物聯網中資料收集器韌體開發'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '物聯網應用_利用AI開發雲端代理人',
+The main approaches 使用AI技術協助開發雲端代理人'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '以json產生資料程式為基礎運用AI開發OpenData',
+The main approaches 給已開發過的json產生資料程式為基礎運用AI開發OpenData'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '以json產生資料程式為基礎運用AI開發亮度OpenData',
+The main approaches 給已開發過的json產生資料程式為基礎AI開發亮度OpenData'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '家長者血氧監控與雲端系統整合_開發血氧感測器資料收集端韌體',
+The main approaches 給已開發過的感測器資料收集器韌體為基礎利用開發血氧感測器資料收集端韌體'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '居家長者血氧監控與雲端系統整合_以json產生資料程式為基礎運用AI開發OpenData',
+The main approaches 使用ai科技開發OpenData管理程式'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is '居家長者血氧監控與雲端系統整合_別的json資料產生程式_利用AI開發視覺化顯示',
+The main approaches 別的json資料產生程式_利用AI開發視覺化顯示管理程式'，
+幫我將附件中圖片去背後，
+置於剛剛上面產生圖片後於由上角處，
+圖片比率寬度於整張圖7分之1
+可以幫我設計這一張圖，直接幫我產生這張圖(JPG格式讓我下載)
+
+
+Can you help me to design a image,which resolution is 1000x1000 pixels.
+The topics of this image is to draw a curve chart of the temperature & humidity sensor data  from clouding platform,
+design a helpful & to draw a curve chart of temperature & humidity sensor data  formt listed in image file:
+ 
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to display a table list for reading temperature & humidity sensor data from clouding platform,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to display a table list for reading specified MAC of  temperature & humidity sensor data from clouding platform,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to create a IoT Web Applicationof  temperature & humidity sensor of clouding platform,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to create a Curve Chart Display of temperature & humidity sensor of clouding platform for specific MAC Address and given datetime interval,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to create a Curve Chart Display of temperature & humidity sensor of clouding platform for specific MAC Address and given datetime interval based on High Chart Components,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `dhtdata` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `temperature` float NOT NULL COMMENT '溫度',
+  `humidity` float NOT NULL COMMENT '濕度',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='溫溼度感測器資料表';
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is to read temperature & humidity sensor and publish the sensor data via WIFI with json document listed bellowing into MQTT Broker.
+The json document of the temperature & humidity sensor  is bellowing:
+{"Device":"48E729732158","Temperature":25.5,"Humidity":74.5}
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMDUino MCU to read temperature & humidity sensor and display on OLED display the sensor data with json document listed bellowing .
+The json document of the temperature & humidity sensor  is bellowing:
+{"Device":"48E729732158","Temperature":25.5,"Humidity":74.5}
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that using python to access mysql and read json document to transform into insert SQL Command to mysql for add a new dhtdata record of temperature & humidity sensor with json document listed bellowing .
+The json document of the temperature & humidity sensor  is bellowing:
+{"Device":"48E729732158","Temperature":25.5,"Humidity":74.5}
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that that BMDUino MCU to read  temperature & humidity sensor into json document to publish json document into MQTT Broker with specified Topic.
+The json document of the temperature & humidity sensor  is bellowing:
+{"Device":"48E729732158","Temperature":25.5,"Humidity":74.5}
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that  create a OLED12864 Display Module, main goals are
+the processes of modulize the indenpent functions to execute each function of OLED12864 Display ,
+and list all indenpent functions  of OLED12864 Display,
+The image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that  BMduino-UNO use button module together,
+the goals of images the test of button is long-pressed or short pressed with BMduino-UNO
+The image must involve the Attach images files.
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that  BMduino-UNO use 接近與環境光感測模組 BMS33M332
+ module together,
+the goals of images the test of 接近與環境光感測模組 BMS33M332
+ is to detect the Proximity and Ambient with BMduino-UNO
+The image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that using BMduino-UNO to design & to develop an IoT and Intelligent Home products & information system .
+ based on concept & approach & system-structure ,
+the goals of images using BMduino-UNO to design & to develop an IoT and Intelligent Home products & information system .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+Using BMduino-UNO to Design & to Develop an IoT and Intelligent Home Allience Products & Information System . Based on Concept & Approach & System-Structure
+
+Using BMduino-UNO to Design & to Develop an IoT and Intelligent Home Allience Products & Information System . Based on ITTechnology & Web-Technology
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that using BMduino-UNO to read 乙醇(Ethanol)，甲醛(Formaldehyde),甲苯(Toluene) from VOC氣體數位模組 .
+the goals of images using BMduino-UNO to to read 乙醇(Ethanol)，甲醛(Formaldehyde),甲苯(Toluene) from VOC氣體數位模組  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that using BMduino-UNO to Alcohol 酒精檢測模組 .
+the goals of images using BMduino-UNO to to read Alcohol from 酒精檢測模組  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that using BMduino-UNO to access GAS sensor .
+the goals of images using BMduino-UNO to to detect the gas outside from GAS sensor.  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses the 433MHz GFSK RF bio-direction transmission sensor to communciation each other  .
+the goals of images using BMduino-UNO uses the 433MHz GFSK RF bio-direction transmission sensor to communciation one which is same as before .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses the temperature & humidity sensor to publish json data listed bellowing with ESP12F WIFI Modules into MQTT Broker,  .
+the goals of images that BMduino-UNO uses 數位型溫濕度偵測模組 as  the temperature & humidity sensor and ESP-12F WiFi模組 as WIFI modules and publish 
+{
+"Device":"48E729732158",
+"Temperature":26,
+"Humidity":61
+} 
+into MQTT Broker and let another display the temperature & humidity sensor in another product as IoT product.
+, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO use wifi modules to access MQTT Broker ,
+and subsribe the topic and then get message from subscribed topic as json document as following
+{
+"Device":"48E729732158",
+"Temperature":26,
+"Humidity":61
+}
+and  BMduino-UNO use OLED 12864 to display the device ID, the temperature & humidity data according received payload from subscribed topic in MQTT Broker.
+
+
+uses the temperature & humidity sensor to publish json data listed bellowing with ESP12F WIFI Modules into MQTT Broker,  .
+the goals of images that BMduino-UNO uses 數位型溫濕度偵測模組 as  the temperature & humidity sensor and ESP-12F WiFi模組 as WIFI modules and publish 
+, so the image must involve the Attach images files.
+
+
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that tell students how to use chatgpt to help them to design web pages,
+but it not design web page works only with chatgpt generating code only after each modified or changed specifictions.
+but also to build students philosiphy of programming approaches and to construct an hirachitical and logical concept and design strategy with coding details by chatgpt help.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is an introduction of Web Design course in Providence University.
+The goals of this course aim to help students to learn how to design web page and to build a professional web site in Internet.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is a brief presentation to tell student Why Web Design is so importamnt in Web Design course in Providence University.
+The goals of this course aim to tell students to be rich after being a excellent programmer after this in the future.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses the two LedButton Modules to work together  .
+the goals of images using BMduino-UNO uses the two LedButton Modules to show each status of each LedButton Modules .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses the two relay Modules to work together  .
+the goals of images using BMduino-UNO uses the two relay Modules to show each status of each LedButton Modules .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses WIFI Modules to Access AP to Internet and show Networking Status informatiom on OLED Display  .
+the goals of images using BMduino-UNO with WIFI Modules to  to Access AP to Internet  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses button modules with OLED 12864 for Display.
+the goals of images using BMduino-UNO with button modules to encode the button status into json document
+{
+"Device":"48E729732158",
+"RelayNumber":1,
+"Command":"ON"
+}
+and send json document into topic:/arduino/SW/MAC Address of MQTT Broker via WIFI Modules.  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses WIFI Modules with OLED 12864 for Display to Access WIFI AP to Internet.
+the goals of images using BMduino-UNO to access MQTT Broker and subscribe topic:/arduino/SW/# and receive subscribed message from MQTT BROKER with json document
+{
+"Device":"48E729732158",
+"RelayNumber":1,
+"Command":"ON"
+}
+and the software can decode the json document with element "Command":, according to element "RelayNumber" to assign which the relay modules
+will be activated with element "Command" = "ON" and deactivated with element "Command" = "OFF" .
+  so the image must involve the Attach images files.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that give any reader to browser UTL https://www.ebookservice.tw/
+and ultimize all services and resource in this eBookService(https://www.ebookservice.tw/)
+
+Can you give a power point file, which tell reader in next topics 1.What is Webserver 2.Why we need webservice 3.Why Using Browser to access Website different from to access html files 4.Why javascript code can running in webserver 5.Why Web Server is so important 6.Introduce XAMPP Package All topics need describe more detail and deeply , each topic need over 5 pages power point
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that give any reader to install Apache Web Server & MySQL Database Server based on XAMPP Package. 
+and How to install & to configuration & to initialize the useable development enviroment.
+so the image must involve the mentioned above requirements.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that teach user to let local Apache Web Server & MySQL Database Server into an Internet Clouding Platform. 
+and How to install & to configuration local web server to fit Router configuration to local IP to Internet IP.
+so the image must involve the mentioned above requirements.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that build a RESTFul API to acc clouding platform to transmitte a oxygen sensor(SpO2) data clouding platform by using WIFI Modules to Access AP to Internet .
+the goals of images using rapid and quick methodology to build a Clouding Data agent on clouding platform .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses Uart Extension Modules to connect the UART interface of any sensor module  .
+the goals of images using BMduino-UNO with Uart Extension Modules to let more the UART interface of any sensor module to work tohether  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses I2C Extension Modules to connect the I2C interface of any sensor module  .
+the goals of images using BMduino-UNO with I2C Extension Modules to let more the I2C interface of any sensor module to work tohether  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO read temperature & humidity sensor data from temperature & humidity sensor Modules .
+the goals of images using BMduino-UNO with I2C of temperature & humidity sensor Modules to build a independent module/Class to reuse later .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+物聯網架構下感測資料設計與規劃
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is use IoT Architecture to build the strategy to design and to plan the data schema for Iot Sensor Module for the clouding platform.  .
+the goals of images using attach file to finish the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is 利用使用歸屬概念整合物聯網架構下感測資料, it means how to design sensor data schema based on IoT Architecture according their relationship between all sensor and ownership .
+the goals of images display the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that build a RESTFul API to transmitte a oxygen sensor(SpO2) data to the clouding platform  by using WIFI Modules to Access AP to Internet .
+the goals of images using rapid and quick methodology to build a DataCollector Data agent to transmitte a oxygen sensor(SpO2) data to the clouding platform with OLED12864 display module .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that use the existing sensor data to json transformer for temperature & humidity sensor into the Oxygen sensor data json transformer.
+The json data example is following:
+existing json document:
+{
+  "Device": "246F28248CE0",
+  "Datalist": [
+    {
+      "Datetime": "20220101",
+      "Temperature": "23",
+      "Humidity": "23"
+    }
+  ]
+}
+
+new json document:
+{
+  "Device": "48E729732158",
+  "Interval": "20200406~20251231",
+  "DateTime": [
+    "100714521",
+    "100715150",
+    "100715152"
+  ],
+  "Oxygen": [
+    97,
+    94,
+    96
+  ],
+  "HeartBeat": [
+    94,
+    76,
+    80
+  ]
+}
+and the goals to image is to rapid migration methodology from existing json document to new json document by using same approaches of existing json transformer software
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that use the json generator in the clouding platform.
+and Make a webpage which have parameters input block in attached file"網頁式查詢明細與圖表顯示查詢區.jpg" 
+and click "查詢資料" icon to generate two charts,
+first is  the "Blood Oxygen" chart in attached file"血氧圖表.jpg" ,
+second is the "Heart Beat" chart in attached file"心跳圖表.jpg" 
+and the goals to image is to rapid migration methodology from existing web page by using same approaches of software Engineering.
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that use the existing sensor data to json transformer for temperature & humidity sensor into the Oxygen sensor data json transformer.
+The json data example is following:
+existing json document:
+{
+  "Device": "246F28248CE0",
+  "Datalist": [
+    {
+      "Datetime": "20220101",
+      "Temperature": "23",
+      "Humidity": "23"
+    }
+  ]
+}
+
+new json document:
+{
+  "Device": "48E729732158",
+  "Interval": "20200406~20251231",
+  "DateTime": [
+    "100714521",
+    "100715150",
+    "100715152"
+  ],
+  "Oxygen": [
+    97,
+    94,
+    96
+  ],
+  "HeartBeat": [
+    94,
+    76,
+    80
+  ]
+}
+and the goals to image is to rapid migration methodology from existing json document to new json document by using same approaches of existing json transformer software
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that use the json generator in the clouding platform.
+and Make a webpage which have parameters input block in attached file"網頁式查詢明細與圖表顯示查詢區2.jpg" 
+and click "查詢資料" icon to generate charts,
+first is  the "Blood Oxygen" & "Heart Beat" chart in attached file"血氧心跳圖表.jpg" ,
+and the goals to image is to rapid migration methodology from existing web page by using same approaches of software Engineering.
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that design clouding Data Agent which sending REST Ful API "http://iot.arduino.org.tw:8888/bigdata/bodytemp/dataadd.php?MAC=11BBCCDDEEFF&bodytemp=41.3"
+via networking to Clouding Platform to pass MAC parameter as Data Collector Device ID and bodytemp parameter as human body temperature from IR temperature modules.
+the goals of images using attach file to finish the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that use BMduino with IR Temperature sensor modules to read  human body temperature from IR temperature modules.
+and After reading IR Temperature sensor then  sending REST Ful API "http://iot.arduino.org.tw:8888/bigdata/bodytemp/dataadd.php?MAC=11BBCCDDEEFF&bodytemp=41.3"
+via networking to Clouding Platform to pass MAC parameter as Data Collector Device ID and bodytemp parameter as human body temperature from IR temperature modules.
+the goals of images using attach file to finish the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+我正在使用esp32s的開發板，安裝micropython的韌體，在上面寫程式， 請您幫我用micropython寫一隻程式，可以取得ESP32S WIFI 的MAC 編號，並印出來
+
+我正在使用esp32s的開發板，安裝micropython的韌體，在上面寫程式， 請您幫我用micropython寫一隻程式，可以可以透過wifi掃描周邊的無線熱點，並印出來
+
+我正在使用esp32s的開發板，安裝micropython的韌體，在上面寫程式，
+ 我連接HC-SR04超音波感測器，
+ trig腳位連接GPIO 5, echo 腳位連接GPIO 18，
+ 請您幫我用micropython寫一隻程式，
+ 可以可以讀取HC-SR04超音波感測器的回傳的距離值，並印出來
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that use BMduino with IR Temperature sensor modules to read  human body temperature from IR temperature modules.
+and we access "http://iot.arduino.org.tw:8888/bigdata/bodytemp/devicelist.php"
+via networking to Clouding Platform view all body temperature Device in the cloduing platform.
+and web page title is "newtitlelogo.jpg" and web page fotter is "newfooterlogo.jpg" and visualized data is "體溫彙總資料.jpg"
+the goals of images using attach file to finish the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+prgbruce@gmail.com，這個信箱。
+
+我給您一個SQL檔案，您可以幫我轉成StarUML的data model 的entity 的mdj檔案，並給我下載
+
+我給您一個SQL 內容，您可以幫我轉成StarUML的data model 的entity 的mdj檔案，並給我下載
+
+
+
+
+The above-mentioned files must have a header image. This image is displayed at the top using "images/header.jpg."
+
+The above-mentioned files must have a copyright notice at the footer, which reads "Address: No. 200, Sec. 7, Taiwan Boulevard, Shalu Dist., Taichung City 43301 Taiwan."
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that a experienced teacher/professor tell students how to attend a contest or competence.
+The all content of power are teaching student how to keep a clear and correct and attitube conpept and approaches to enhance them to get high grade , even to be winner in each contest or competence step by step.
+the goals of images using attach file to finish the image based on aboved-mentioned topics. 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that use BMduino with Voice Extension modules to let the hardware system to speak voice and sound.
+Inregrated BMduino with Voice Extension modules, we can add temperature & humidity sensor module to speak how many Celsius temperature and How much humidity now.
+the goals of images using attach file to finish the useable and flexibile module of related modules and functions . 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+我使用網址:https://www.bestmodulescorp.com/tc/bma36m302.html，
+產品是半導體式燃氣偵測模組(BMCOM) BMA36M302,
+ 半導體式燃氣偵測模組(BMCOM) BMA36M302 是使用UART 通訊介面,
+ 我使用BMduino BMCOM2來連接半導體式燃氣偵測模組(BMCOM) BMA36M302，
+ 進行通訊後讀取感測器資料，
+ 請幫我寫一隻Arduino C語言的程式，並加上詳細的繁體中文註解，
+ 程式主要功能是：
+ 1.要多使用自訂函式區分功能
+ 2.我要在loop()區塊，每3分鐘讀取一次感測器資料
+ 3.讀取感測器資料超過正常人不能容忍的濃度，要出現警示文字，
+  告訴使用者"注意安全"
+  
+  
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that use BMduino with Voice Extension modules to let the hardware system to speak voice and sound.
+Inregrated BMduino with Voice Extension modules, So this embeded system can display and speak the values of the  temperature & humidity sensor module to speak how many Celsius temperature and How much humidity now.
+the goals of images using attach file to finish the useable and flexibile module of related modules and functions . 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+我是一個類似史懷哲的人，
+可以幫寫下一篇我的自傳，
+最少可以超過一萬字以上的自傳，
+請利用網路資源，參考史懷哲的相關資料，
+幫我幫寫下一篇我的自傳，
+最少可以超過一萬字以上的自傳
+
+
+可以幫我設計一個圖片，解析度為1024X1024，
+主要用來當作一個演講的封面。
+演講的題目為"運用物聯網技術可以衍生之研究議題"，
+主要探討物聯網技術與物聯網應用對於企業成長，
+企業流程改造，企業發展，會有哪一些機會可以應用，
+並透過目前最紅的AI技術與生成式AI等相關技術，
+可以與物聯網技術與物聯網應用相輔相成，
+請透過上述的內容與概念來產生對應圖片
+
+
+我的github上，使用destop github PC， 同步文件下的GitHub某一個保管箱的資料夾，在push origin的時候，發現有一個PC下的檔案超過100M，destop github PC告知我不能超過100M，無法 push origin。 我到PC那個檔案超過100M的資料夾，全部刪除檔案，再重新開啟destop github PC，，再重新commit all後，可以通過，但是在push origin的時候，仍發現有一個PC下的檔案超過100M，destop github PC告知我不能超過100M，無法 push origin，可以我已經刪除那個檔案下全部檔案，為什麼，如何解決
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is that use BMduino with Voice Extension modules to let the hardware system to speak voice and sound.
+Inregrated BMduino with Voice Extension modules, So this embeded system can display and speak voice via json document through return payload on subscribed topic from MQTT Broker.
+the goals of images using attach file to finish the useable and flexibile module of related modules and functions . 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+請用PYTHON語言，幫我設計一個九九乘法表
+
+
+請用c語言，幫我設計下列文字圖形的程式
+
+     *
+	***
+   *****
+  *******
+ *********
+***********
+
+Apple 蘋果AirPods Pro 3
+
+
+
+Can you help me to design a image,which resolution is 1600x1600.
+The topics of this image is that BMduino-UNO uses I2C Extension Modules to connect the I2C interface of any sensor module  .
+the goals of images using BMduino-UNO with I2C Extension Modules to let more the I2C interface of any sensor module to work tohether  .
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+請幫我設計一張解析度為 1600x1600 的圖片。
+
+這張圖片的主題是 BMduino-UNO 使用 I2C 擴充模組連接任何感測器模組的 I2C 介面。
+
+這張圖片的目的是展示如何使用 BMduino-UNO 和 I2C 擴充模組來連接更多感測器模組的 I2C 介面。
+
+基於概念、方法和系統結構，這張圖片必須包含附件圖片檔案。
+
+
+請幫我設計一張解析度為 1024x1024 的圖片。
+這張圖片的主題是"Apple 蘋果AirPods Pro 3 介紹"。
+這張圖片的目的是"產品功能展示"、"使用情境"、"賣點"。
+基於上述概念請自行設計這張圖片。
+
+幫我列舉"史懷哲"一生大事為一個表格
+
+請幫我設計一張解析度為 1024x1024 的圖片。
+Topic is "How to Use Popular Free Book Resource in Taiwan"
+
+
+幫我設計一個指導老師的圖
+請問您希望「指導老師的圖」呈現哪一種風格或用途？
+例如以下幾種方向可供參考：
+
+🎓 學術風格：老師站在黑板前講課、拿著筆電或書本、背景是教室或校園。
+
+💡 指導場景：老師在指導學生專題報告、看著筆電討論作品或競賽。
+
+🧑‍🏫 個人形象照：單一老師人物，背景乾淨，適合放在學校網站或簡報中。
+
+🌐 科技感風格：老師在指導 AI、物聯網、程式設計、創客或實驗室主題的場景。
+
+❤️ 溫馨教育風格：老師關心學生、輔導學習、指導專題的溫暖畫面。
+請告訴我您希望的 解析度（例如1024x1024）、風格（學術、科技、溫馨…） 和 用途（簡報、海報、網站、比賽），
+請再幫我確認幾個細節，這樣我可以幫您生成更準確的「指導老師個人形象照」：
+
+📏 圖片解析度：是否使用同樣的 1024x1024？
+
+🧑‍🏫 人物設定：
+
+您希望是男性還是女性老師？
+
+外觀年齡大約（例如中年、年輕、長者）？
+
+是否希望與您相似（例如像「BruceTsao 永忠老師」的風格）？
+
+🎓 服裝與場景：
+
+服裝希望是西裝、襯衫、或教師休閒風？
+
+背景是校園、教室、科技風、還是純色背景（例如藍灰色漸層）？
+
+🧠 用途：
+
+是用於簡報封面、網站個人介紹頁、還是競賽海報？
+
+請回覆以上幾點（可簡略回答），我就能立刻幫您生成符合的「指導老師個人形象照」圖像。
+同樣的 1024x1024，男生、西裝、教室、科技風、網站個人介紹頁
+
+
+可以幫我設計一個網頁，
+有一個主頁，檔名叫做"index.php"，
+請依據附檔："index.php"內容，進行擴充，其餘不更改，
+請再程式:"include 'toptitle.php';"之後加入下列功能。
+請幫我用javascript寫一個menu 程式，
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.htm"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+當上面都改寫好程式之後，
+請將程式顯示出來，並且提供indexnew.php， 讓我下載
+
+
+可以幫我設計一個網頁，
+有一個主頁，檔名叫做"index.php"，
+請依據附檔："index.php"內容，進行擴充，其餘不更改，
+請再程式:"include 'toptitle.php';"之後加入下列功能。
+請幫我用javascript寫一個menu 程式，
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+上面四個主menu， 希望可以居中畫面。
+當上面功能加到index.php內，
+並加上詳細的繁體中文註解，讓我可以輕易了解。
+請將程式顯示出來，並且提供indexnew.php， 讓我下載
+
+請幫我設計一張圖，解析度1024x1024， 
+主題是："BMDuino整合AI工具快速開發雲端主頁菜單設計"，
+主要是使用ChatGPT與原來沒有四個主菜單的index.php，
+透過下列提示字，
+---------------
+可以幫我設計一個網頁，
+有一個主頁，檔名叫做"index.php"，
+請依據附檔："index.php"內容，進行擴充，其餘不更改，
+請再程式:"include 'toptitle.php';"之後加入下列功能。
+請幫我用javascript寫一個menu 程式，
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.htm"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+當上面都改寫好程式之後，
+請將程式顯示出來，並且提供indexnew.php， 讓我下載
+---------------
+幫我設計出具有選單功能的index.php
+請依照內容幫我設計一張圖
+
+用附件index.php，請修改內容，把四個menu水平居中， 並針對內容加上詳細的繁體中文解釋
+
+這是一個arduino的專案，使用BMduino開發版，連接紅外測溫模組，利用http get(http://iot.arduino.org.tw:8888/c08/bodytemp/dataadd.php?MAC=11BBCCDDEEFF&bodytemp=54)傳到雲端，
+主程式是：Oxygen_DataCollectorV2.ino，請幫我詳細分析整個程式架構與邏輯，並整理好一份完整的文件告所我
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image are using BMduino MCU with CO2 Sensor Module to 
+design a helpful & modulized OLED display modules, functions and testing
+the goals of images using attach file to finish the useable and flexibile module of related modules and functions . 
+ based on concept & approach & system-structure, so the image must involve the Attach images files.
+
+
+Can you help me to design a image,which resolution is 1024x1024. 
+The topics of this image are using BMduino MCU with CO2 Sensor Module 
+to design an IoT product and Clouding Platform for intelligent Home,
+the goals of images using attach file 
+to finish the useable and flexibile module of An IoT product for CO2 Detective Sensor
+
+
+請幫我用附件的資料，為CO2的資料表，
+請幫我設計一個網頁，透過http get 取的MAC=網卡編號  的方式，
+以systime 最大值之最後一筆，
+透過chart.js， 每三秒鐘，更新一次，
+畫出 GUAGE 圖。
+請協助我寫出上述之php程式
+
+
+我利用genco2json.php，產生如下的json資料
+{
+  "Device": "083A8DF11676",
+  "Interval": "20200406~20251231",
+  "DateTime": [
+    "111514471",
+    "111514475",
+    "111514482",
+    "111514490",
+    "111514493"
+  ],
+  "co2": [
+    1271,
+    1302,
+    1321,
+    1314,
+    1312
+  ]
+}
+可以幫我寫一隻php的程式，可以輸入MAC(網卡編號)、start(開始時間)、end(結束時間)
+，透過這三個資料，透過http get方式，呼叫genco2json.php，傳入上面參數，
+產生json資料後，用這個資料，幫我在網站上畫出曲線圖
+
+可以幫我加入資料為excel檔案，可以按下按鈕，提供下載
+
+以上面為版本，請再圖下面，產生由json資料的一個資料表格
+
+以上面的程式為標準，幫我加上一個PDF的按鈕，按下這個按鈕，會加圖表與資料表格，繪製到一個PDF 檔案，讓我下載
+
+以上面的程式為準，把MAC：後面文字框，改成select標籤，利用SQL語法，select MAC from co2 where 1 group by MAC order by MAC asc ，產生MAC資料，當成select標籤的名稱與內容，修改整個程式
+
+幫我設計一張1024x1024的圖片，主要內容與情境敘述如下：
+我請ChatGPT幫忙，從OpenData介面，產生下面資料，
+{
+  "Device": "083A8DF11676",
+  "Interval": "20251115144834~20251115145034",
+  "DateTime": [
+    "111514490",
+    "111514493",
+    "111514500"
+  ],
+  "co2": [
+    1314,
+    1312,
+    1322
+  ]
+}
+用這個JSON資料來產生可以產生圖表的介面，
+並產生這個介面的網頁程式，
+請幫我設計這樣一張圖
+
+
+
+幫我設計一張1024x1024的圖片，主要內容與情境敘述如下：
+可以從co2資料表，資料結構如下:
+CREATE TABLE `co2` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` varchar(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() COMMENT '資料輸入時間',
+  `co2value` float NOT NULL COMMENT '二氧化碳(CO2)',
+  `systime` varchar(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+可以產生opendata的程式，
+並透過http get的方式
+http://iot.arduino.org.tw:8888/bmduino/co2/genco2json.php?MAC=網路卡號碼&start=開始日期時間&end=結束日期時間
+在網站上產生下列json資料
+{
+  "Device": 網路卡號碼,
+  "Interval": 開始日期時間~結束日期時間,
+  "DateTime": [
+    "111514490",
+    "111514493",
+    "111514500"
+  ],
+  "co2": [
+    1314,
+    1312,
+    1322
+  ]
+}
+請幫我設計這樣一張圖
+
+雲端OPENDATA介面程式?MAC=網路卡號碼&start=開始日期
+
+
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is to CO2 Data Collector to Access Clouding Platform,
+and a Clouding Data Agent can receive SENSOR DATA AND DEVICE INFORMATION VIA RESTFUL API,
+AND transform all passing parameter by http get into writting a new record ,
+it's data schema is following :
+CREATE TABLE `co2` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` varchar(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() COMMENT '資料輸入時間',
+  `co2value` float NOT NULL COMMENT '二氧化碳(CO2)',
+  `systime` varchar(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+請幫我設計這樣一張圖
+
+---------
+使用MICROSOFT WINWORD， 使用內定的參考文獻功能，
+如何從 GOOGLE SCHALAF使用MICROSOFT WINWORD， 使用內定的參考文獻功能，
+
+如何從 GOOGLE 學術搜尋中，將搜尋到的文獻內容，
+插入到WINDOWS 的文獻功能
+
+
+幫我設計一張1024x1024的圖片，主要內容與情境敘述如下：
+設計一個整合BMduino開發板與二氧化碳模組，
+進行物聯網產品開發，
+所以要設計一個co2資料表，資料結構如下:
+CREATE TABLE `co2` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` varchar(12) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() COMMENT '資料輸入時間',
+  `co2value` float NOT NULL COMMENT '二氧化碳(CO2)',
+  `systime` varchar(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+請幫我設計這樣一張圖
+
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is to a database agent to help IoT-clients anywhere to transmit their sensors data into clouding platform,
+design a helpful & to read temperature & humidity sensor data and to transmit their sensors data into clouding platform,
+The temperature & humidity sensor data table schemt is bellowing:
+CREATE TABLE `co2` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `MAC` char(14) CHARACTER SET ascii NOT NULL COMMENT '裝置MAC值',
+  `IP` char(20) CHARACTER SET ascii NOT NULL COMMENT '連線IP位址',
+  `crtdatetime` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp() COMMENT '資料輸入時間',
+  `co2value` bigint(20) NOT NULL COMMENT '二氧化碳(CO2)',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '使用者更新時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci COMMENT='二氧化碳感測值資料表';
+
+幫我設計一個logo， 解析度約1000x1000， 要能夠表現智慧家居中，血氧與體溫量測之概念
+
+
+------------------------
+請修改"temp2jsonwithdate.php"， 
+在此程式中使用"genjsondata.php"透過，
+http://iot.arduino.org.tw:8888/c08/bloodoxygen/genjsondata.php?MAC=mac變數&start=start變數&end=end變數之http get語法，
+產生:DateTime與Oxygen與HeartBeat，共三個資料，
+產生第一個圖表：稱作血氧資料圖表，
+標題要有MAC變數表示裝置編號，start變數+end=end變數當作起訖時間
+DateTime是日期時間，用於X軸，
+用 Oxygen 當作Y軸，繪製取線，單位是Spo2(%)，
+繪製此圖表。
+產生第二個圖表：稱作心跳資料圖表，
+標題要有MAC變數表示裝置編號，start變數+end=end變數當作起訖時間
+DateTime是日期時間，用於X軸，
+用 HeartBeat 當作Y軸，繪製取線，單位是次(BPM)，
+繪製此圖表。
+產生第三個圖表：稱作心跳資料圖表，
+標題要有MAC變數表示裝置編號，start變數+end=end變數當作起訖時間
+DateTime是日期時間，用於X軸，
+用 Oxygen 當作第一個Y軸，繪製取線，單位是Spo2(%)，
+用 HeartBeat 當作第二個Y軸，繪製取線，單位是次(BPM)，
+繪製此圖表。
+
+請用此兩個資料集， 在"topfooter.php"'上方，
+產生三個曲線圖
+
+
+
+改成 Chart.js 版本，或想多加一條例如「平均數值」輔助線
+
+
+請可以加上最高數值與最低數值的顯示在圖表上
+
+
+根據上面程式，可以增加一個表格在圖表下方，
+顯示json內的資料，並在表格最上方，
+顯示MAC與起訖時間在表格抬頭
+
+
+請根據上方程式，
+加上一個按鈕可以下載json的資料，
+其資料格式是excel的資料格式， 
+再加上一個按鈕可以將圖表與表格資料列印，
+ 再加上一個按鈕可以將圖表與表格資料轉成pdf，提供下載，
+
+
+幫我設計一張圖，接析度1000x1000，
+主要是可以透過BMduino開發版，
+透過ESP-12F Wi-Fi模組讀取網路，
+讀取CO2感測模組，
+讀出CO2 二氧化碳數值後，
+透過RESTFul API:http://iot.arduino.org.tw:8888/bmduino/co2/dataadd.php?MAC=AABBCCDDEEFF&co2=15600
+，將讀取二氧化碳數值透過參數co2=15600，
+傳送到雲端，
+請參考附件圖檔，
+進行圖檔繪製
+
+-------------
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個意象 logo，
+圖的內容，主要表達科技、農業、智慧、生活等意念，
+希望用不同顏色對不同的意象、主題、特定物等，
+採用不同的顏色
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個意象 logo，
+圖的內容，主要表達物聯網中，入侵偵測的系統，
+用到ESP32S，PIR紅外線生物感測模組
+希望用不同顏色對不同的意象、主題、特定物等，
+採用不同的顏色
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用BMduino Voice Widget，
+用到語音播放擴充板，將語音寫入模組。
+讓該語音板可以整合為智慧語音系統
+
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用BMduino開發版，，
+開發PIR偵測模組，為專業獨立模組。
+讓該PIR偵測模組之獨立模組，
+可以被以整合為入侵測系統
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用BMduino開發版，，
+使用PIR偵測模組，透過語音播放擴充板，
+可以建立非法入侵感測與警示產品
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用BMduino開發版，
+整合ESP32FWiFi模組，
+訂閱MQTT BROKER，
+當街收到下列JSON PAYLOAD:
+{
+"Device":"083A8DF11676",
+"Location":"臥室",
+"Status":"Active“
+}
+會透過語音播放擴充板，
+發出語音警示使用者語音，警示使用者
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用BMduino開發版，
+整合ESP32FWiFi模組與PIR偵測模組，當偵測到友人的時候
+會發送下列JSON PAYLOAD:
+{
+"Device":"083A8DF11676",
+"Location":"臥室",
+"Status":"Active“
+}
+到發布之MQTT BROKER，
+而語音警示系統端收到到下列JSON PAYLOAD:
+{
+"Device":"083A8DF11676",
+"Location":"臥室",
+"Status":"Active“
+}
+會透過語音播放擴充板，
+發出語音警示使用者語音，警示使用者
+為整個"BMduino開發非法入侵感測與警示產品"
+
+
+Can you help me to design a image,which resolution is 1024x1024.
+The topics of this image is 使用AI工具ChatGPT，協助學生，不需要了解HTML等語法，
+就可以設計出網站，主題是"透過AI建立一個簡單網站雛型"
+the goals of images display the image based on aboved-mentioned topics. 
+ 
+ 
+ 
+我使用adafruit的HTU21DF溫溼度感測器，
+使用ESP32單片機的micropython，
+HTU21DF溫溼度感測器透過I2C 連接到ESP32單片機上，
+請用ESP32單片機的micropython
+幫我寫一隻透過HTU21DF溫溼度感測器讀取溫溼度的程式
+
+
+我使用OLED12832顯示器，驅動晶片是SSD1306，
+是黑白單色之顯示器，，
+使用ESP32單片機的micropython，
+OLED12832顯示器，透過I2C 連接到ESP32單片機上，
+請用ESP32單片機的micropython
+幫我寫一隻透過顯示文字"HELLOW WORLD"在OLED顯示幕上
+
+
+幫我將附件的檔案開啟，讀入內容，
+該內容為Arduino C語言，
+請針對內容之程式邏輯與程序，使用draw.io軟體，
+加上詳細的繁體中文，匯出紹這個程式的函式與流程，
+並提供XML讓我下載
+
+
+可以閱讀附件，是Arduino C語言所寫，請詳細閱讀後，
+請讀取並將其轉換成使用draw.io繪製的程式流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，
+並讓我下載draw.io格式的流程圖檔案嗎？
+
+
+我在附檔中有Arduino C 程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，
+並讓我下載draw.io格式的流程圖檔案嗎？
+
+
+我在附檔中有Arduino C 程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+我在附檔中有Python程式碼，
+請讀取並將其轉換成使用draw.io繪製的程式，版本為V28.2.8的流程圖。
+你能幫我為這個附檔中的程式繪製流程圖，並轉成draw.io 可以匯入的XML格式內容，
+讓我在draw.io繪製的程式可以匯入其產生的流程圖
+並讓我下載draw.io格式的流程圖，提供下載XML格式內容檔案嗎？
+
+
+幫我讀取附件，將附件內的貓咪，加上財神的帽子與衣服，轉成圖片讓我下載
+
+幫我將上傳檔案內程式，為Arduino C & CPP 語言加上詳細的繁體中文註解
+
+幫我附件中的貓，產生一隻跟它班配的母貓，並跟他一起相鄰而坐，並為這兩隻貓穿上西服與婚紗，像是夫妻一般並產生這樣的圖片
+
+這隻程式已經可以在on_message()讀到
+{
+"Device": "E89F6DE8F3BC",
+"Temperature": 24,
+"Humidity": 77
+}，
+並decode為三個變數且列印出來，
+希望可以將這三個變數，
+在轉成"http://iot.arduino.org.tw:8888/bmduino/dhtdata/dataadd.php?MAC=AABBCCDDEEFF&T=34&H=34"，
+其中MAC=json內的Device，
+T=json內的Temperature，
+H=json內的Humidity，並且將此HTTP GET字串，
+在透過REQUEST發送到雲端平台
+
+Can you help me to design a image,which resolution is 1024x1024. 
+The topics of this image are using BMduino-UNO with Bluetooth Module(HC-05) by using Bluetooth Protocol 2.0 .
+to design an Bluetooth related to BMduino-UNO for mobile and intelligent application with mobile phone together,
+the goals of images using attach file 
+to finish the useable and flexibile module of  mobile and intelligent application with mobile phone together
+
+請用繁體中文幫我介紹由mpu 6050設計出來的加速度計及陀螺儀，其採用的的技術、原理與應用領域與延伸技術做一個詳細的介紹
+
+請用繁體中文幫我介紹Digital Motion Processor, DMP。其採用的的技術、原理與應用領域與延伸技術做一個詳細的介紹
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達使用HUB8735開發版，，
+安裝Arduino IDE 開發工具安裝與設定。
+請幫我設計這一張圖
+
+請用繁體中文詳細介紹deepseek有何強大的功能
+
+請分析附件中的圖片，了解圖片內容後，用繁體中文告訴我圖片內容是甚麼
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達：
+"如何在DeepSeek建立使用者帳號"
+請幫我設計這一張圖
+
+請用繁體中文詳細介紹draw.io 流程圖有何強大的功能
+
+請用繁體中文詳細介紹draw.io 強大的內涵與系統功能
+
+如何安裝draw.io流程圖繪製軟體
+
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達：
+"如何安裝draw.io流程圖繪製軟體"
+請幫我設計這一張圖
+
+AI如何幫我解釋程式_幫我註解程式吧
+
+
+AI如何幫我解釋程式幫我註解程式吧
+
+請您幫我設計一張圖，
+解析度1000x1000，
+這張圖片是一個簡報封面，
+圖的內容，主要表達：
+"使用DeepSeek AI工具，協助開發者將開發之程式碼
+轉成draw.io可以解譯之XML格之流程圖檔案提供下載
+與匯入後可以匯出程式流程圖"
+請幫我設計這一張圖
+
+INSERT INTO locklist (
+    systime,
+    mid,
+    lockdevice,
+    cardnumber,
+    lactivate,
+    startdatetime,
+    enddatetime
+)
+SELECT
+    r.systime,
+    r.id AS mid,
+    r.rfidkey AS lockdevice,          -- 你指定：lockdevice = rfidkey
+    r.rfidkey AS cardnumber,          -- 卡號
+    r.activate AS lactivate,
+    '20200101010101' AS startdatetime,
+    '99991230235959' AS enddatetime
+FROM rfidlist r;
+
+
+我建立兩個資料表，結構如下：
+
+CREATE TABLE `rfidlist` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `crtdatetime` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '資料創立時間',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '資料新增日期時間',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL,
+  `rfidkey` char(12) CHARACTER SET ascii NOT NULL COMMENT 'RFID卡號',
+  `activate` int(11) NOT NULL DEFAULT '0' COMMENT '狀態',
+  `startdatetime` char(14) CHARACTER SET ascii DEFAULT NULL COMMENT '啟用時間',
+  `enddatetime` char(14) CHARACTER SET ascii DEFAULT NULL COMMENT '結束時間'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='RFID 清單列表';
+
+CREATE TABLE `lockdevice` (
+  `id` int(11) NOT NULL COMMENT '主鍵',
+  `crtdatetime` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '資料建立時間',
+  `systime` char(14) CHARACTER SET ascii NOT NULL COMMENT '資料日期時間',
+  `IP` char(20) CHARACTER SET ascii DEFAULT NULL COMMENT '連線IP Address',
+  `deviceid` char(12) CHARACTER SET ascii NOT NULL COMMENT '門鎖裝置編號',
+  `devicename` char(60) DEFAULT NULL,
+  `activate` int(11) NOT NULL COMMENT '狀態',
+  `location` char(200) DEFAULT NULL COMMENT '位置',
+  `building` char(120) DEFAULT NULL COMMENT '為哪一個區域與建築物與樓層'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='RFID集團門禁裝置資料表';
+
+我找rfidlist資料用"select * from rfidlist where activate = 1 and group by rfidkey "
+但是我希望上面資料可以避開rfidkey 不存在
+下列SQL產生的資料:
+SELECT cardnumber FROM locklist WHERE lockdevice = '483FDACA32A3' group by cardnumber  order by cardnumber asc;
+，請幫我產生對應SQL碼
+
+
+SELECT * FROM locklist WHERE lockdevice != '483FDACA32A3' group by cardnumber,lactivate order by cardnumber, lactivate asc 
+
+SELECT cardnumber FROM locklist WHERE lockdevice = '483FDACA32A3' group by cardnumber  order by cardnumber asc;
+
+select * from rfidlist where activate = 1 and group by rfidkey 
+
+我電腦使用windows11，
+滑鼠用羅技M720，
+使用當中常常遇到如果瀏覽器可以上下捲，
+捲到下方時看網頁，
+常常看到螢幕自動往上捲(人沒有動滑鼠)，
+請問是甚麼原因，
+	可否改善
+
+我安裝apache .MYSQL.phpmyadmin， 連上phpmyadmin， 出現:
+You don't have permission to access this resource.
+
+Additionally, a 403 Forbidden error was encountered while trying to use an ErrorDocument to handle the request.
+請問如何解決
+
+我安裝apache .MYSQL.phpmyadmin， 連上phpmyadmin， 出現:
+You don't have permission to access this resource.
+
+Additionally, a 403 Forbidden error was encountered while trying to use an ErrorDocument to handle the request.
+請問如何解決
+
+我安裝XAMPP套件，內有apache .MYSQL.phpmyadmin， 連上phpmyadmin， 出現:
+You don't have permission to access this resource.
+
+Additionally, a 403 Forbidden error was encountered while trying to use an ErrorDocument to handle the request.
+請問如何解決
+
+
+在繁體中文作業系統中執行DOS版簡體程式，顯示不正確文字，如何解決
+
+
+
+可以幫我設計一個網頁，
+我有一個主頁，檔名叫做"index.php"，
+index.php 裡面會呼叫 include 'toptitle.php' 這之程式，
+toptitle.php 為頁面的標題與抬頭
+我希望能夠幫我修改toptitle.php 這隻程式
+可以用javascript寫一個menu 功能，
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+當上面功能都改寫好程式之後，
+給我新的toptitle.php讓我下載
+
+
+可以幫我設計一個網頁，
+我有一個主頁，檔名叫做"index.php"，
+index.php 裡面會呼叫 include 'toptitle.php' 這之程式，
+toptitle.php 為頁面的標題與抬頭
+我希望能夠幫我修改toptitle.php 這隻程式
+可以用javascript寫一個menu 功能，
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+
+---
+可以幫我設計一個網頁，
+我有一個主頁，檔名叫做"index.php"，
+index.php 裡面會呼叫 include 'toptitle.php' 這之程式，
+toptitle.php 為頁面的標題與抬頭
+我希望能夠幫我修改toptitle.php 這隻程式
+可以用javascript寫一個menu 功能，
+
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+這個menu是透明色為底圖，所有menu有四個大項目的文字顏色為黑色，
+所有的submenu的項目的文字顏色為綠色，
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+-NUK-
+可以幫我設計一個網頁，
+我有一個主頁，檔名叫做"index.php"，
+index.php 裡面會呼叫 include 'toptitle.php' 這之程式，
+toptitle.php 為頁面的標題與抬頭
+我希望能夠幫我修改toptitle.php 這隻程式
+可以用javascript寫一個menu 功能，
+
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+這個menu是透明色為底圖，所有menu有四個大項目的文字顏色為黑色，
+所有的submenu的項目的文字顏色為藍色，
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+
+---NUK ----
+可以幫我設計一個網頁，
+我有一個主頁，檔名叫做"index.php"，
+index.php 裡面會呼叫 include 'toptitle.php' 這之程式，
+toptitle.php 為頁面的標題與抬頭
+我希望能夠幫我修改toptitle.php 這隻程式
+可以用javascript寫一個menu 功能，
+
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+這個menu是透明色為底圖，所有menu有四個大項目的文字顏色為黑色，
+所有的submenu的項目的文字顏色為藍色，
+所有的submenu的項目的背景色顏色為灰色
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+
+
+----
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+這個menu是透明色為底圖，所有menu有四個大項目的文字顏色為黑色，
+所有的submenu的項目的文字顏色為綠色，
+所有menu與submenu 的文字，用第一級heading的字體大小來顯示，
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+----
+
+這個menu有四個大項目，項目名字分別叫做"Home"、"My information"、"My Teaching"、"My Writing"，
+項目"Home"，使用者點選之後，會連結到"index.php"，
+項目"My information"，下面又有三個submenu分別為"My Profile"、"My Award"、"My Student"。
+當使用者點選到submenu:"My Profile"，會轉址到"menu01a.php",
+當使用者點選到submenu:"My Award"，會轉址到"menu01b.php",
+當使用者點選到submenu:"My Student"，會轉址到"menu01c.php",
+項目"My Teaching"，下面又有三個submenu分別為"My Courses"、"My Speech"、"My YouTube"。
+當使用者點選到submenu:"My Courses"，會轉址到"menu02a.php",
+當使用者點選到submenu:"My Speech"，會轉址到"menu02b.php",
+當使用者點選到submenu:"My YouTube"，會轉址到"menu03c.php",
+項目"My Writing"，下面又有三個submenu分別為"My Paper"、"My Books"、"My Article"。
+當使用者點選到submenu:"My Paper"，會轉址到"menu03a.php",
+當使用者點選到submenu:"My Books"，會轉址到"menu03b.php",
+當使用者點選到submenu:"My Article"，會轉址到"menu03c.php",
+所有使用者點選任何到submenu，會轉址到對應的網頁，都會開啟該網頁於原來的頁面。
+這個menu與submenu是白色為底圖，所有menu有四個大項目的文字顏色為黑色，
+所有的submenu的項目的文字顏色為綠色，
+所有menu與submenu 的文字，用第一級heading的字體大小來顯示，
+當上面功能都改寫好程式之後，
+請將這個menu出現在toptitle.php最後面，
+也就是toptitle.php 頁面內容的最下方，
+出現該菜單。
+給我新的toptitle.php讓我下載
+
+
+---
+我要設計一個主頁，檔名叫做aaa.php，在頁面上方我要連接該目錄下\images\newtitlelogo.jpg，於最上方居中顯示，接下來出現該目錄下\images\main.jpg，居中顯示。
+頁面最下方我要連接該目錄下\images\newfooterlogo.jpg，於最下方居中顯示，請幫我產生這樣的php程式碼，並提供給我下載該程式檔
+
+在HTML語法中，Head標籤中，其內容主要為哪一些內容，請詳加介紹
+
+我的主程式是dataadd.php，
+主要功能是傳入MAC,T,H三個參數，
+對照MAC,temperature,humidity三個欄位，
+將對照的值轉成對應新增dhtdata資料表的新增語法(dhtdata資料表參考dhtdata.sql)，
+然後執行新增SQL語法後，
+將資料傳入dhtdata資料表。
+所以請參考mq5.sql內的語法，
+了解mq5資料表內所有欄位，
+參考上面程式，
+改成只傳入MAC，
+Q兩個數值，
+對應MAC,mqvalue兩個欄位，
+請依上面的dataadd.php程式與上面描述，
+改寫新的程式來適應參數MAC,Q兩個參數來新增mq5資料表內的資料，
+請產生新的程式並讓我下載
+
+在PHP語法，用sprintf()內的格式化字串，請列舉所有格式化字串的內容與詳細解釋
+
+我使用XAMPP，在控制台啟動mysql，發現無法啟動，訊息是
+上午 09:21:19  [mysql] 	Error: MySQL shutdown unexpectedly.
+上午 09:21:19  [mysql] 	This may be due to a blocked port, missing dependencies, 
+上午 09:21:19  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+上午 09:21:19  [mysql] 	Press the Logs button to view error logs and check
+上午 09:21:19  [mysql] 	the Windows Event Viewer for more clues
+上午 09:21:19  [mysql] 	If you need more help, copy and post this
+上午 09:21:19  [mysql] 	entire log window on the forums
+請問如何修護與讓MYSQL可以啟動成功
+
+我使用XAMPP，在控制台啟動mysql，發現無法啟動，訊息是
+#1932 - Table 'big.noise' doesn't exist in engine
+請問如何修護與讓MYSQL可以啟動成功
+
+以下是修改後的 devicelist.php。它會在產生表格的迴圈中，根據列索引的奇偶性，為每一列（<tr>）動態設定白色或淡灰色的背景色。
+
+
+這是一個php的程式，會產生資料存在陣列$d01~$d07中， 後來用for迴圈產生表格內的每一筆資料，可以幫我改上述表格內資料，單數筆整列背景色為白色，偶數列整列背景色為淡灰色，請幫我改這隻程式
+---
+我有一隻程式，名字叫做dataadd.php，這隻程式是一隻使用REST Ful API通訊，他利用
+HTTP GET方式，命令格式為：dataadd.php?MAC=AABBCCDDEEFF&T=32.1&H=78.94，
+MAC=AABBCCDDEEFF 為傳入的網路卡編號，為寫入dhtdata資料表的MAC欄位，
+T=32.1 為傳入溫度浮點數型態資料，為寫入dhtdata資料表的temperature欄位，
+H=78.94 為傳入濕度浮點數型態資料，為寫入dhtdata資料表的humidity欄位，
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+我有一個新的需求，請利用上面的dataadd.php，上述描述原理
+改寫為以下需求：
+1.HTTP GET方式，命令格式為：dataadd.php?MAC=AABBCCDDEEFF&mq=23454
+MAC=AABBCCDDEEFF 為傳入的網路卡編號，為寫入mq5資料表的MAC欄位，
+mq=23454.2 為傳入氣體資料，為長整數型態資料，為寫入mq5資料表的mqvalue欄位，
+2.mq5資料表的所有欄位請參考：mq5_schema.sql 檔案，
+3.其他的資料欄位，請照舊，
+4.HTTP GET方式傳入的資料對應的欄位要修正為正確的內容，
+請幫我寫出出上列需求的php程式，攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+我有一隻程式，名字叫做devicelist.php，這隻程式是一隻group by MAC 來利用MAC欄位群組化
+把群組化的資料，用for迴圈，每一筆資料產生對應的一列資料(在表格之中)
+表格之中MAC Address 是使用群組查詢的資料中的MAC產生的 ，
+表格之中Start Date Time 是使用群組查詢的資料中的min產生的，
+表格之中End Date Timee 是使用群組查詢的資料中的max產生的，
+表格之中Average Temperature 是使用群組查詢的資料中的temperature產生的，
+
+表格之中Average Humidity 是使用群組查詢的資料中的humidityre產生的，
+表格之中Records Count 是使用群組查詢的資料中的count產生的，
+表格之中Query Detail 是使用群組查詢的資料中的$op1a產生的，
+
+
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+
+我有一個新的需求，請利用上面的devicelist.php，上述描述原理
+改寫為以下需求：
+1.表格之中Average Temperature 要改成Average MQValue<br>平均PPM，
+是使用群組查詢的資料中的mqvalue產生的，資料型態為整數，
+2.表格之中Average Humidity  拿掉
+3.其他的資料欄位，請照舊原來dhtdata_schema.sql來了解後，，
+4.請根據，mq5資料表的所有欄位請參考：mq5_schema.sql 檔案，進行利用MAC欄位群組化改寫
+請幫我寫出出上列需求的php程式，攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+我有一隻程式，名字叫做devicelist.php，這隻程式是一隻group by MAC 來利用MAC欄位群組化
+把群組化的資料，用for迴圈，每一筆資料產生對應的一列資料(在表格之中)
+表格之中MAC Address 是使用群組查詢的資料中的MAC產生的 ，
+表格之中Start Date Time 是使用群組查詢的資料中的min產生的，
+表格之中End Date Timee 是使用群組查詢的資料中的max產生的，
+表格之中Average Temperature 是使用群組查詢的資料中的temperature產生的，
+表格之中Average Humidity 是使用群組查詢的資料中的humidityre產生的，
+表格之中Records Count 是使用群組查詢的資料中的count產生的，
+表格之中Query Detail 是使用群組查詢的資料中的$op1a產生的，
+
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+
+我有一個新的需求，請利用上面的devicelist.php，上述描述原理
+改寫為以下需求：
+1.表格之中Average Temperature 要改成Average BodyTemperature<br>平均血氧，
+是使用群組查詢的資料中的bodytemperature產生的，資料型態為整數，
+2.表格之中Average Humidity  拿掉
+3.其他的資料欄位，請照舊原來dhtdata_schema.sql來了解後，，
+4.請根據，bodytemp資料表的所有欄位請參考：bodytemp.sql 檔案，進行利用MAC欄位群組化改寫
+請幫我寫出出上列需求的php程式，攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+
+
+
+我有一隻程式，名字叫做devicelist.php，這隻程式是一隻group by MAC 來利用MAC欄位群組化
+把群組化的資料，用for迴圈，每一筆資料產生對應的一列資料(在表格之中)
+表格之中MAC Address 是使用群組查詢的資料中的MAC產生的 ，
+表格之中Start Date Time 是使用群組查詢的資料中的min產生的，
+表格之中End Date Timee 是使用群組查詢的資料中的max產生的，
+表格之中Average Temperature 是使用群組查詢的資料中的temperature產生的，
+表格之中Average Humidity 是使用群組查詢的資料中的humidityre產生的，
+表格之中Records Count 是使用群組查詢的資料中的count產生的，
+表格之中Query Detail 是使用群組查詢的資料中的$op1a產生的，
+
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+
+我有一個新的需求，請利用上面的devicelist.php，上述描述原理
+改寫為以下需求：
+1.表格之中Average Temperature 要改成Average BodyTemperature<br>平均血氧，
+是使用群組查詢的資料中的bodytemperature產生的，資料型態為整數，
+該資料室由bodytemp資料表的bodytemperature進行平均值後的欄位顯示在表格中每一筆資料列中，
+2.表格之中Average Humidity  拿掉
+3.其他的資料欄位，請照舊原來dhtdata_schema.sql來了解後，，
+4.請根據，bodytemp資料表的所有欄位請參考：bodytemp.sql 檔案，進行利用MAC欄位群組化改寫
+請幫我寫出出上列需求的php程式，
+表格中單列與雙列的不同顏色要保留，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+-----
+我有一隻程式，名字叫做datalistforMAC.php，這隻程式是一隻來利用http get方式傳入MAC欄位來進行查詢的程式，
+把群組化的資料，用for迴圈，每一筆資料產生對應的一列資料(在表格之中)
+表格之中MAC Address 是使用群組查詢的資料中的MAC產生的 ，
+表格之中IP Address 是使用群組查詢的資料中的IP產生的，
+表格之中Update Time 是使用群組查詢的資料中的systime產生的，
+表格之中Temperature 是使用群組查詢的資料中的temperature產生的，
+表格之中Humidity 是使用群組查詢的資料中的humidity產生的，
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+
+我有一個新的需求，請利用上面的datalistforMAC.php，同樣是上述描述原理的程式
+改寫為以下需求：
+1.表格之中Temperature 要改成BodyTemperature<br>體溫，
+是使用群組查詢的資料中的bodytemperature產生的，資料型態為整數，
+該資料室由bodytemp資料表的bodytemperature進行平均值後的欄位顯示在表格中每一筆資料列中，
+2.表格之中Average Humidity  拿掉
+3.其他的資料欄位，請照舊原來dhtdata_schema.sql來了解後，，
+4.請根據，bodytemp資料表的所有欄位請參考：bodytemp.sql 檔案，進行利用MAC欄位群組化改寫
+請幫我寫出出上列需求的php程式，
+表格中單列與雙列的不同顏色，單列背景色為白色黑字，雙列的背景色為淡灰色黃字，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+{
+"Device":"246F28248CE0",
+"Datalist":
+[
+{"DateTime":"20200406005544",
+"Temperature":20.600,
+"Humidity":58.29999
+},
+{
+"DateTime":"20200406005604",
+"Temperature":20.6000005,
+"Humidity":58.20000005
+}
+]
+}\
+dht2jsonwithdate.php?MAC
+
+我有一隻程式，名字叫做dht2jsonwithdate.php，
+這隻程式是一隻來利用http get方式傳入MAC,start,end欄位來進行查詢的程式，
+傳入的MAC參數是必須要等於MAC欄位，
+systime欄位要大於等於start參數並小於等於 end參數，產生的查詢資料
+
+
+我有一個新的需求，請利用上面的dht2jsonwithdate.php同樣是上述描述原理的程式
+改寫為以下需求：
+他的資料欄位，請照舊原來dhtdata_schema.sql來了解後
+1.產生json文件，並顯示在該程式回應畫面上
+2.json第一個資料為Device， 內容為傳入的MAC參數，
+3.json第二個資料為Datalist， 內容為查詢資料的產生的json陣列，
+4.查詢資料的產生的json陣列其內容，第一個資料為DateTime，
+內容為查詢資料的systime，
+第二個資料為Temperature，內容為查詢資料的temperature,
+第三個資料為Humidity，內容為查詢資料的humidity。
+最後將上面透過程式產生的查詢資料，用迴圈產生上述的json資料到畫面上。
+
+請幫我寫出上列需求的同樣程式，
+使用bodytemp.sql來了解料欄位，
+進行下列改寫
+上述1,2,3三項不變
+4改為：查詢資料的產生的json陣列其內容，第一個資料為DateTime，
+內容為查詢資料的systime，
+第二個資料為BodyTemperature，內容為查詢資料的bodytemperature,
+最後將上面透過程式產生的查詢資料，用迴圈產生上述的json資料到畫面上。
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+
+----
+請幫我產生一隻genjsondata.htm的程式
+畫面要有三個輸入欄位，兩個按鈕
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+第二個輸入欄位，提示為"開始日期(YYYYMMDDhhmmss):"，輸入值為t2
+第三個輸入欄位，提示為"結束日期(YYYYMMDDhhmmss):"，輸入值為t3
+第一個按鈕為清除上列輸入欄位的資料
+第二個按鈕為執行bodytempwithdate.php?MAC=48E7294DFFB3&start=0000&end=9999
+該程式有三個參數，MAC參數要等於t1,start參數要等t2， end參數要等於t3，
+按下該按鈕，執行action=odytempwithdate.php加上上述的參數
+
+----
+請參考genjsondata.htm的程式
+參考bodytemp.sql
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+將第一欄位輸入欄位，改為下拉式選項，其內容為bodytemp資料表之MAC欄位的群組化欄位為內容
+按下該按鈕，執行action=bodytempwithdate.php加上上述的參數
+第二個輸入欄位，提示為"開始日期(YYYYMMDDhhmmss):"，輸入值為t2，預設值為19990101000000
+第三個輸入欄位，提示為"結束日期(YYYYMMDDhhmmss):"，輸入值為t3，預設值為99991231235959
+請幫我完成上列程式
+
+---
+請參考genjsondata.htm的程式
+參考bodytemp.sql
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+將第一欄位輸入欄位，改為下拉式選項，其內容為bodytemp資料表之MAC欄位的群組化欄位為內容
+按下該按鈕，執行action=odytempwithdate.php加上上述的參數
+請幫我完成上列程式
+---
+請參考genjsondata.htm的程式
+參考bodytemp.sql
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+將第一欄位輸入欄位，改為下拉式選項，其內容為bodytemp資料表之MAC欄位的群組化欄位為內容
+按下該按鈕，執行action=odytempwithdate.php加上上述的參數
+第二個輸入欄位，提示為"開始日期(YYYYMMDDhhmmss):"，輸入值為t2，預設值為19990101000000
+第三個輸入欄位，提示為"結束日期(YYYYMMDDhhmmss):"，輸入值為t3，預設值為99991231235959
+請幫我完成上列程式
+
+
+
+---
+請參考genjsondataV2.php的程式
+參考bodytemp.sql
+增加第三個按鈕，
+幫我執行原有的bodytempwithdate+上述參數後，
+產生一個圖表，
+使用chart.js的技術
+可以畫出systeime為X 值時間，bodytemperature為Y軸的曲線圖，
+請幫我完成上列程式
+---
+我有一隻程式，名字叫做datalistforMAC.php，
+這隻程式是一隻來利用http get方式傳入MAC欄位來進行查詢的程式，
+把查詢的資料，用for迴圈，每一筆資料產生對應的一列資料(在表格之中)
+表格之中MAC Address 是使用群組查詢的資料中的MAC產生的 ，
+表格之中IP Address 是使用群組查詢的資料中的IP產生的，
+表格之中Update Time 是使用群組查詢的資料中的systime產生的，
+表格之中Temperature 是使用群組查詢的資料中的temperature產生的，
+表格之中Humidity 是使用群組查詢的資料中的humidity產生的，
+dhtdata資料表的所有欄位請參考：dhtdata_schema.sql 檔案，
+
+我有一個新的需求，請利用上面的datalistforMAC.php，同樣是上述描述原理的程式
+改寫為以下需求：
+1.表格之中MAC Address 照舊，用MAC欄位產生的
+2.表格之中IP Address 照舊，用IP欄位產生的，
+3.表格之中Update Time 照舊，用systime欄位產生的，
+4.表格之中Temperature ，要改成MQValue<br>PPM，用mqvalue欄位產生的，
+5.原來程式架構所抓的資料欄位，請照舊原來dhtdata_schema.sql來了解後，，
+4.請根據， mq5資料表的所有欄位請參考： mq5_schema.sql 檔案，進行利用MAC欄位等進行改寫
+請幫我寫出出上列需求的php程式，
+新產生表格中單列與雙列的不同顏色，單列背景色為白色黑字，雙列的背景色為淡灰色黃字，
+攥寫的程式，必須加上詳細的繁體中文註解，
+--
+我有一隻程式，會產生javascript 的菜單與子菜單，我發現菜單與子菜單的字體太大，希望小一點，可否幫我改一下程式
+
+---
+我有一隻程式，名字叫做dht2jsonwithdate.php，
+這隻程式是一隻來利用http get方式傳入MAC,start,end欄位來進行查詢的程式，
+傳入的MAC參數是必須要等於MAC欄位，
+systime欄位要大於等於start參數並小於等於 end參數，產生的查詢資料
+
+
+我有一個新的需求，請利用上面的dht2jsonwithdate.php同樣是上述描述原理的程式
+改寫為以下需求：
+他的資料欄位，請照舊原來dhtdata_schema.sql來了解後
+參考新的資料檔：使用mq5_schema.sql來了解料欄位，
+1.產生json文件，並顯示在該程式回應畫面上
+2.json第一個資料為Device， 內容為傳入的MAC參數，
+3.json第二個資料為Datalist， 內容為查詢資料的產生的json陣列，
+4.查詢資料的產生的json陣列其內容，第一個資料為DateTime，
+內容為查詢資料的systime，
+第二個資料為MQValue，內容為查詢資料的mqvalue,
+最後將上面透過程式產生的查詢資料，用迴圈產生上述的json資料到畫面上。
+
+請幫我寫出上列需求的同樣程式，
+
+進行下列改寫
+上述1,2,3三項不變
+4改為：查詢資料的產生的json陣列其內容，第一個資料為DateTime，
+內容為查詢資料的systime，
+第二個資料為MQValue，內容為查詢資料的mqvalue,
+最後將上面透過程式產生的查詢資料，用迴圈產生上述的json資料到畫面上。
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請幫我產生一隻genjsondata.htm的程式
+畫面要有三個輸入欄位，兩個按鈕
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+第二個輸入欄位，提示為"開始日期(YYYYMMDDhhmmss):"，輸入值為t2，預設值為19990101000000
+第三個輸入欄位，提示為"結束日期(YYYYMMDDhhmmss):"，輸入值為t3，預設值為99991231235959
+第一個按鈕為清除上列輸入欄位的資料
+第二個按鈕為執行genjsondata.php?MAC=48E7294DFFB3&start=0000&end=9999
+該程式有三個參數，MAC參數要等於t1,start參數要等t2， end參數要等於t3，
+按下該按鈕，執行action=genjsondata.php加上上述的參數
+請幫我完成上列程式
+---
+請參考genjsondata.htm的程式
+參考mq5_schema.sql
+第一個輸入欄位，提示為"裝置編號:"，輸入值為t1
+將第一欄位輸入欄位，改為下拉式選項，其內容為mq5資料表之MAC欄位的群組化欄位為內容
+按下該按鈕，執行action=genjsondata.php加上上述的參數
+第二個輸入欄位，提示為"開始日期(YYYYMMDDhhmmss):"，輸入值為t2，預設值為19990101000000
+第三個輸入欄位，提示為"結束日期(YYYYMMDDhhmmss):"，輸入值為t3，預設值為99991231235959
+請幫我完成上列程式，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請參考genjsondataV2.php的程式
+參考mq5_schema.sql
+增加第三個按鈕，
+此按鈕為將產生的json資料中的datalist資料，
+用表格的方式列示出來，
+新產生表格中單列與雙列的不同顏色，單列背景色為白色黑字，雙列的背景色為淡灰色黃字，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請參考genjsondataV3.php的程式
+參考mq5_schema.sql
+增加第四個按鈕，
+此按鈕為將產生表格轉出，可以下載所有資料為excel檔XLS個格式，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請參考blood2jsonwithdateV05.php的程式
+參考bloodoxygen.sql
+增加一按鈕，
+此按鈕為將產生表格進行列印成pdf檔，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+請參考genjsondataV2.php的程式
+參考mq5_schema.sql
+增加第三個按鈕，
+此按鈕為將產生的json資料中的datalist資料，
+用表格的方式列示出來，
+新產生表格中單列與雙列的不同顏色，單列背景色為白色黑字，雙列的背景色為淡灰色黃字，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請參考genjsondataV3.php的程式
+參考mq5_schema.sql
+增加第四個按鈕，
+此按鈕為將產生表格轉出，可以下載所有資料為excel檔XLS個格式，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+----
+請參考genjsondataV4.php的程式
+參考mq5_schema.sql
+增加第五個按鈕，
+此按鈕為將產生表格進行列印成pdf檔，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+---
+請參考genjsondataV4.php的程式
+參考mq5_schema.sql
+增加第五個按鈕，
+此按鈕為將產生表格進行列印成pdf檔，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+---
+
+請參考temp2jsonwithdateV04.php的程式
+參考bodytemp.sql
+增加第一個按鈕，
+此按鈕為將產生表格進行列印成pdf檔，讓使用者下載，
+再增加第一個按鈕，
+此按鈕為將產生圖表進行列印成pdf檔，讓使用者下載，
+再增加第一個按鈕，
+此按鈕為將產生所有圖表與表格資料，
+轉成一個excel的檔案，第一個頁籤是表格資料，
+第二個頁籤之後，產生每一個圖表於頁籤上，
+讓使用者下載，，讓使用者下載，
+攥寫的程式，必須加上詳細的繁體中文註解，
+
+------------
+
+對於網址：https://mirrors.apple2.org.za/，可以用瀏覽器閱讀與下載，但是我想把整個網站clone到本機端，有甚麼辦法
+
+----
+
+可以用php OOP class的方法，根據bodytemp.sql的資料檔，寫出一個bodytemp的class， 該class具有新增資料表，新增/修改/刪除/查詢資料等所有功能的method，請幫我寫出這個php class4
+
+
+我用以activedevice為主表(參考：activedevice_schema.sql)，
+left join allcourse資料表(參考：allcourse_schema.sql)，
+join欄位為activedevice.cid =allcourse.id，
+排序為attendancetime,MAC 從小到大排序
+顯示 activedevice.* 與 allcourse.*欄位
+要將上面的 SQL變成create view ，view  
+檔名稱為：Vactivedevice
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，請依1-7，為星期一到 星期日，
+請在這支程式加入weekday的資料，仍然是原來讀到allcourse帶過來的值，
+但是weekday為1-7，請轉成星期一到 星期日的方式顯示，請修改這支程式
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，內容為1-7，為星期一到 星期日，
+已經修改activedeviceadd.php可以容納這個星期起欄位，
+但是activedeviceadd.php的action到activedeviceadd_OK.php
+activedeviceadd_OK.php並沒有更新星期幾這個欄位到activedevice資料檔(參考：activedevice_schema.sql)對應的欄位，
+請修改activedeviceadd_OK.php這支程式為正確的程式
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，請依1-7，為星期一到 星期日，
+請在這支程式加入weekday的資料，仍然是原來讀到allcourse帶過來的值，
+但是weekday為1-7，請轉成星期一到 星期日的方式顯示，
+參考activedeviceadd.php程式，他已經修改好這個 星期己的問題，
+但是請修改setdeviceactive.php這支程式，
+符合上述需要
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，請依1-7，為星期一到 星期日，
+請在這支程式加入weekday的資料，仍然是原來讀到allcourse帶過來的值，
+但是weekday為1-7，請轉成星期一到 星期日的方式顯示，
+參考attendmgr.php程式，他還沒有修改顯示星期幾的問題，
+但是請修改listcoursedata.php這支程式，
+希望修改這支程式，修改顯示星期幾的問題，並且把"星期幾"位置移到ID之後
+符合上述需要
+
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，請依1-7，為星期一到 星期日，
+請在這支程式加入weekday的資料，仍然是原來讀到allcourse帶過來的值，
+但是weekday為1-7，請轉成星期一到 星期日的方式顯示，
+參考attendmgr.php程式，他還沒有修改顯示星期幾的問題，
+但是請修改listcoursedata.php這支程式，
+希望修改這支程式，修改顯示星期幾的問題，並且把"星期幾"位置移到ID之後
+符合上述需要
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，請依1-7，為星期一到 星期日，
+請在這支程式加入weekday的資料，仍然是原來讀到allcourse帶過來的值，
+但是weekday為1-7，請轉成星期一到 星期日的方式顯示，
+參考attendmgr.php程式，他還沒有修改顯示星期幾的問題，
+並使用select下拉式方式選取，value 為為1-7，顯示內容轉成星期一到 星期日的方式顯示，
+但是請修改courseadd.php這支程式，
+希望修改這支程式
+符合上述需要
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，內容為1-7，為星期一到 星期日，
+已經修改courseadd.php可以容納這個星期幾這個欄位，
+但是activedeviceadd.php的action到activedeviceadd_OK.php
+courseadddb_OK.php並沒有更新星期幾這個欄位到allcourse資料檔(參考：allcourse_schema.sql)對應的欄位，
+請修改courseadddb_OK.php這支程式為正確的程式
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，內容為1-7，為星期一到 星期日，
+已經修改courseadd.php可以容納這個星期幾這個欄位，
+但是courseedt.php的並沒有修正這個欄位，
+由於這支程式式修改allcourse資料表的內容，
+所以請參考courseadd.php顯示星期幾這個欄位，
+並在程式進入時有讀取allcourse資料表，
+要將allcourse資料表得weekday讀取值，設定對應螢幕星期幾的select下拉式選項的預設值中，
+請修改courseedt.php這支程式為正確的程式
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，內容為1-7，為星期一到 星期日，
+已經修改courseedt.php可以容納這個星期幾這個欄位，
+但是courseedt.php的action到courseedtdb_OK.php
+courseedtdb_OK.php並沒有更新星期幾這個欄位到allcourse資料檔(參考：allcourse_schema.sql)對應的欄位，
+請修改courseedtdb_OK.php這支程式為正確的程式
+
+
+由於allcourse資料表增加一個欄位，weekday。
+為星期幾，內容為1-7，為星期一到 星期日，
+但是coursemember.php的並沒有修正這個欄位，
+由於這支程式式會讀取allcourse資料表的內容，
+所以請參考courseadd.php顯示星期幾這個欄位，
+並在程式進入時顯示讀取allcourse資料表的內容，
+但是在資料表格第一列，顯示allcourse資料表的courseid與coursename，
+是否可以改為顯示allcourse資料表的內容為：weekday+":"+courseid+"-"+coursename+"("+id+")"，
+請修改coursemember.php這支程式為正確的程式
+
+
+在onlineattendadd.php程式中，在action=addattendall.php(全部出席)，
+在addattendall.php資料中， attenddata資料表(參考：attenddata_schema.sql)中的
+rfidnumber欄位，並沒有帶回來student資料表(參考：student_schema.sql)的studentcard欄位資料，
+請修正addattendall.php
+
+attenddata(出席資料表)	
+
+參考:attendmgr.php，幫我在"線上點名編修"按鈕後，加上一個按鈕"補錄曠課"的按鈕，
+其action=courseattendabsent.php，
+幫我修改這隻程式
+
+
+參考:onlineattendadd.php，
+攥寫程式:courseattendabsent.php，
+
+在傳入的取得從 attendmgr.php 傳來的 allcourse.id與點名日期：可由畫面輸入，預設為今天，
+透過這些資料，去coursemember資料檔(參考：coursemember_schema.sql)以allcourse.id找到該課status='work'狀態的學生，
+轉為"該出席資料集"，
+在用 attenddata資料檔(參考:attenddata_schema.sql)，比對條件是allcourse.id+點名日期：可由畫面輸入找出資料集為"已點名資料集"，
+以迴圈找出"該出席資料集"中每一位學生，若資料不存在於"已點名資料集"，
+則顯示該資料於畫面資料表格上，
+最後按下"更新資料"按鈕，其action=updateattendabsent.php，傳入資料也參考:onlineattendadd.php
+畫面資料表格上欄位參考onlineattendadd.php，但是最後欄位"狀態"內容預設在'absent'狀態，
+並把"全部出席"按鈕與對應程式去除，
+在按下"更新資料"按鈕後，轉到action的對應程式。
+幫我攥寫這隻程式。
+
+參考:onlineattendadd.php，
+參考程式:courseattendabsent.php，
+修改程式:courseattendabsent.php，
+courseattendabsent.php把選擇Checkbox拿掉了(預設checked)，
+主鍵、學生ID都不見了，請參考：onlineattendadd.php補回
+還有資料表最下方的"回到點名管理"按鈕與"重置"按鈕也都不見了，
+幫我修改程式:courseattendabsent.php這隻程式。
+
+
+參考:updateattend.php
+攥寫：updateattendabsent.php
+在傳入的check狀態資料陣列，的學生ID資料陣列，的學生狀態資料陣列，
+三個資料傳入updateattendabsent.php，
+把資料列第一欄check box值，資料列第二欄為"學生ID"，資料列第五欄為"狀態"用陣列傳入。
+將cid填入課程主鍵，sid填入傳入的"學生ID"，rfidnumber填入 student資料表的studentcard(用"學生ID"查詢主鍵)，
+sysday填入傳入的上層傳入的"點名日期"，systime填入getdataorder()值，attendtime填入系統時間，status填入'absent'
+完成程式後，轉址回到:attendmgr.php
+
+
+參考:onlineattendadd.php
+在onlineattendadd.php按下"更新資料"按鈕，
+在按下"更新資料"按鈕時，"點名日期"右方的輸入欄位，
+應該填入attenddata 資料表的sysday欄位，請修正
+
+參考:onlineattendadd.php，其點名日期的欄位，在使用者變更後，
+在按下"更新資料"按鈕時，"點名日期"右方的輸入欄位，
+傳遞到updateattend.php，
+其updateattend.php沒有再存attenddata資料檔(參考:attenddata_schema.sql)，
+其sysday填入資料不是最新的上層onlineattendadd.php，其點名日期的欄位最後資料
+請修正updateattend.php，
+
+幫我修改這隻程式:setactivecourse.php，
+由於activedevice資料表增加id欄位為主鍵，
+請在畫面資料顯示最左邊增加主鍵欄位並顯示欄位資料
+
+參考activedeviceadd.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+請修正action=activedeviceadd_OK.php，
+修正新增資料時，id欄位為自動新增，所有修改整個程式符合新欄位需要
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正etdeviceactive.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正setdeviceactive.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正setactivedevicework.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正setactivedevicestop.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正=setactivedeviceinvalid.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+
+參考setactivecourse.php，
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+畫面中四個按鈕：「設定課程機器」、「啟動」、「停用」、「作廢」、「刪除」，
+原來是傳入MAC欄位為ACTION後面程式的參數，
+現在全部傳入參數改為ID=id主鍵欄位為傳入資料
+所以請修正=delactivedevice.php，
+修正該程式為傳入ID參數，並更新資料WHERE條件改為主鍵為傳入ID參數
+
+參考setactivecourse.php，
+setactivecourse.php按下"新增讀卡機"按鈕，ACTION=activedeviceadd.php
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+代表新增一台機器activedevice資料表(activedevice_schema.sql)，
+activedeviceadd.php按下"新增"按鈕後，
+ACTION=activedeviceadd_OK.php，
+請修改activedeviceadd_OK.php，
+如果activedevice資料表的同一台機器(mac欄位)，不可能用於同一課程(cid欄位)一筆以上，
+所以該程式，如果mac欄位+cid欄位相同，則不可以新增資料，
+反之則新增資料。
+請修改此程式
+
+
+參考setactivecourse.php，
+setactivecourse.php按下"設定課程機器"按鈕，ACTION=setdeviceactive.php
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+代表一台機器不可以用於同一課程兩次，
+如果activedevice資料表的同一台機器(mac欄位)，不可能用於同一課程(cid欄位)一筆以上，
+所以該程式action=setdeviceactivedb_OK.php，
+如果mac欄位+cid欄位相同，出現訊息"該機器已被設定該課程"的對話窗，
+按下對話窗確定後，回到setactivecourse.php程式，
+反之出現訊息"該機器完成設定該課程"的對話窗，
+按下對話窗確定後，回到setactivecourse.php程式，
+請修改此程式setdeviceactivedb_OK.php
+
+
+參考setactivecourse.php，
+setactivecourse.php按下"設定課程機器"按鈕，ACTION=setdeviceactive.php
+由於這之程式是使用activedevice資料表(activedevice_schema.sql)，
+由於activedevice資料表(activedevice_schema.sql)增加id欄位為主鍵，
+代表一台機器不可以用於同一課程兩次，
+如果activedevice資料表的同一台機器(mac欄位)，不可能用於同一課程(cid欄位)一筆以上，
+所以該程式action=setdeviceactivedb_OK.php，
+如果mac欄位+cid欄位相同，出現訊息"該機器已被設定該課程"的對話窗，
+按下對話窗確定後，回到setactivecourse.php程式，不可以有任何更新動作，
+反之出現訊息"該機器完成設定該課程"的對話窗，
+按下對話窗確定後，根據畫面資料與傳入ID主鍵來更新activedevice資料表(activedevice_schema.sql)
+但是發現status的資料被輕微空白
+
+回到setactivecourse.php程式，
+但是setdeviceactivedb_OK.php
+請修改此程式setdeviceactivedb_OK.php
+
+activedeviceadd.php程式action=狀態，
+但是畫面的狀態值沒有傳過去到
+請個別修正這兩隻程式
+
+這隻程式，die("錯誤：裝置編號 " . htmlspecialchars($mac)
+        . " 已設定於課程 ID = " . intval($cid)
+        . "（activedevice.id = " . intval($existing['id']) . "），不可重複新增。");
+不會回到setactivecourse.php，要如何改
+
+參考：coursemember.php，
+因該程式改成使用vcoursemember資料表，
+請修改顯示畫面的表格資料，
+在"學號"一欄後，顯示"學生證卡號"一欄，
+請修正coursemember.php，
+				
+參考：activedeviceadd.php，
+activedeviceadd.php有"狀態"資料，但action=activedeviceadd_OK.php，
+activedeviceadd_OK.php 程式並沒有將"狀態"資料更新到activedevice資料表，
+請修正所有程式符合這樣的規定
+
+該程式"狀態"的select box沒有預設在'work'，當選到課程(select box)，"狀態"的select box也應該預設在'work'
+
+參考：setdeviceactive.php，
+setdeviceactive.php有"狀態"資料，但action=setdeviceactivedb_OK.php，
+setdeviceactivedb_OK.php 程式並沒有將"狀態"資料更新到activedevice資料表，
+請修正所有程式符合這樣的規定
+setdeviceactivedb_OK.php
+
+
+參考修正qrycourseattend.php，
+再附件的Vattenddata資料檔中(vattenddata_schema.sql)，
+似乎沒有將IP欄位找出來，
+請將IP欄位找出來，並加入資料顯示欄位中，
+並顯示在學號欄位之前，
+請修正這隻程式
+
+參考修正attendmgr.php，，
+本支程式似乎沒有將連線使用用戶連線端的IP讀出來，
+請將連線使用用戶連線端的IP讀出來儲存位IP變數，
+並將此IP變數傳到所有按鍵按下的所有action=??所有程式
+請修正這隻程式
+
+
+參考修正attendmgr.php，，
+本支程式似乎沒有將連線使用用戶連線端的IP讀出來，
+但是如果是本機使用者(localhost or 127.0.0.1)
+請將連線使用用戶連線端的IP讀出來儲存位IP變數，
+但是本機使用者(localhost or 127.0.0.1)會變為'::1'，請更改為'127.0.0.1'，其餘不變
+
+請修正這隻程式::1
+
+參考attendmgr.php，
+修正這隻程式:onlineattendadd.php，
+接收attendmgr.php傳入的IP變數，
+並將此IP變數傳到所有按鍵按下的所有action=??所有程式
+請修正這隻程式
+
+
+參考:onlineattendadd.php
+修正：addattendall.php，
+修正這隻程式:addattendall.php，
+接收onlineattendadd.php傳入的IP變數，
+並將此IP變數，再新增或修改attenddata資料表(attenddata_schema.sql)
+將此IP變數存入IP欄位之中，
+請修正這隻程式
+
+幫我將attenddata 中的IP改為'114.12.34.45'，SQL 要如何寫
+
+
+參考:courseattendedt.php
+修正：courseattendedt.php，
+這隻程式沒有接收上方attendmgr.php傳入的IP變數
+但是本機使用者(localhost or 127.0.0.1)會變為'::1'，請更改為'127.0.0.1'，其餘不變
+請將此傳入的IP變數如同attendmgr.php方式顯示IP變數，
+還有讀取attenddata資料檔(attenddata_schema.sql)沒有將attenddata資料檔的ip欄位讀出來，
+並在畫面顯示的資料中，顯示attenddata資料檔的ip欄位在主鍵欄為之後，
+並且將此attenddata資料檔的ip欄位，傳入action=??的程式，
+請修正這隻程式
+
+
+參考:courseattendedt.php
+修正：updateattend.php，
+這隻程式沒有接收上方courseattendedt.php傳入的IP變數
+但是本機使用者(localhost or 127.0.0.1)會變為'::1'，請更改為'127.0.0.1'，其餘不變
+請將此傳入的IP變數如同attendmgr.php方式顯示IP變數，
+本程式會傳入allcourse.id(課程主鍵)+點名日期參數，
+對取attenddata資料檔(attenddata_schema.sql)進行查詢後，
+該allcourse.id(課程主鍵)+點名日期參數符合attenddata資料檔產生出"出席資料集"，
+並且會將"出席資料集"迴圈讀取後更新到attenddata資料檔，
+請加入判斷，若"出席資料集"的IP為空值，
+請在更新到attenddata資料檔時，
+其IP欄位更新為傳入的傳入的IP變數
+請修正這隻程式updateattend.php
+
+
+courseattendedt.php有傳入上層傳入的IP變數，
+但是沒有將上層傳入的IP變數，
+傳入action=updateattend.php的程式，
+請修正
+
+
+參考:regrfid.php
+修正：regrfid.php，
+這隻程式使用attenddata資料檔(attenddata_schema.sql)，
+為了防止重複刷卡：目前每次有效刷卡都會新增一筆，
+若需「同一天同一課程只記一次」，
+需在 INSERT 前先查詢是否已存在，
+所以attenddata資料檔的cid，sysday，sid，如果比對有相同，
+則不需要在"insert into attenddata	..."等敘述，
+但是cardlog資料檔，仍需要新增資料，
+請修正這隻程式
+
+
+#1062 - Duplicate entry '14-20261030-8' for key 'checkduplicate'
+ SELECT cid,sysday,sid,systime  FROM `attenddata` WHERE 1 order by cid,sysday,sid,systime  asc 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
