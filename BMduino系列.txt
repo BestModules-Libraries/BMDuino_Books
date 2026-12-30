@@ -1,0 +1,795 @@
+BMduino程式設計(基礎篇)　BMduino Programming (Basic Concept & Tricks)》
+新北 https://www.ebookservice.tw/nt/book/dec4b2c4-cfca-4e8b-b11c-eddccef4e1ab
+高雄 https://www.ebookservice.tw/ks/book/dec4b2c4-cfca-4e8b-b11c-eddccef4e1ab
+
+台灣雲端書庫已上架
+《BMduino程式設計(基礎篇)　BMduino Programming (Basic Concept & Tricks)》
+新北市：https://www.ebookservice.tw/nt/book/dec4b2c4-cfca-4e8b-b11c-eddccef4e1ab
+高雄市：https://www.ebookservice.tw/ks/book/dec4b2c4-cfca-4e8b-b11c-eddccef4e1ab
+
+
+--------------------------------------
+BMduino開發工具安裝與設定2.3.X
+新北 https://www.ebookservice.tw/ntl2/book/9b97b94a-2aea-429d-8ec8-77fcc59cda64
+
+高雄https://www.ebookservice.tw/ks/book/9b97b94a-2aea-429d-8ec8-77fcc59cda64
+
+
+BMDuino整合環境與函式庫安裝與設定
+新北https://lib.ebookservice.tw/nt/#book/8ae9bab9-d9a8-43c3-87cf-574f905ab8dc
+高雄https://lib.ebookservice.tw/ks/#book/8ae9bab9-d9a8-43c3-87cf-574f905ab8dc
+
+
+BMDuino_GPIO基礎入門篇
+新北https://lib.ebookservice.tw/nt/#book/a215a081-ca5f-42e3-9ee6-352550d06132
+高雄https://lib.ebookservice.tw/ks/#book/a215a081-ca5f-42e3-9ee6-352550d06132
+
+
+BMDuino_BCOM入門篇
+新北https://lib.ebookservice.tw/nt/#book/38c21bb6-1afd-49de-8db3-a8c494c38832
+高雄https://lib.ebookservice.tw/ks/#book/38c21bb6-1afd-49de-8db3-a8c494c38832
+
+
+介紹BMduino官網感測零件
+新北https://lib.ebookservice.tw/nt/#book/01333e81-c816-4814-a23a-19c28f51e6ef
+高雄https://lib.ebookservice.tw/ks/#book/01333e81-c816-4814-a23a-19c28f51e6ef
+ 
+
+以使用情境介紹感測元件原理_使用情境與設計理念
+新北https://lib.ebookservice.tw/nt/#book/57a3f1a0-90e2-49f1-9d6e-1f9cc325514e
+高雄https://lib.ebookservice.tw/ks/#book/57a3f1a0-90e2-49f1-9d6e-1f9cc325514e
+
+介紹WiFi環境與網路環境使用情境的開發技巧
+
+新北　 https://lib.ebookservice.tw/nt/#book/6ad5995e-2d46-4da3-bde9-c00fa6645bc9
+
+高雄　 https://lib.ebookservice.tw/ks/#book/6ad5995e-2d46-4da3-bde9-c00fa6645bc9
+
+ 
+
+Bmduino使用WiFi模組基本方式
+新北 https://lib.ebookservice.tw/nt/#book/4a129d81-ae6b-44ba-842a-4b3f637cff3b
+
+高雄 https://lib.ebookservice.tw/ks/#book/4a129d81-ae6b-44ba-842a-4b3f637cff3b
+
+
+Bmduino使用http GET連上雲端平台基本介紹
+新北 https://lib.ebookservice.tw/nt/#book/c7feffff-e8b7-4e98-8c21-34ef64cfdd2a
+
+高雄 https://lib.ebookservice.tw/ks/#book/c7feffff-e8b7-4e98-8c21-34ef64cfdd2a
+
+BMDuino整合數位型溫濕度偵測模組模組化程式開發
+
+
+使用溫溼度感測器與顯示器來使用溫溼度感測器與顯示器來介紹溫溼度感測顯示產品之開發理念與技巧
+新北 https://lib.ebookservice.tw/nt/#book/23e63329-409f-4111-80d8-3dc2e3124c79
+
+高雄 https://lib.ebookservice.tw/ks/#book/23e63329-409f-4111-80d8-3dc2e3124c79
+
+
+BMDuino整合OLED顯示器模組化程式開發
+新北 https://lib.ebookservice.tw/nt/#book/63a5b213-199b-496f-9705-e69eecadd9bf
+
+高雄 https://lib.ebookservice.tw/ks/#book/63a5b213-199b-496f-9705-e69eecadd9bf
+
+
+BMduino整合數位型溫濕度偵測模組模組化開發
+新北 https://www.ebookservice.tw/nt/book/d012e570-9732-4f92-aef8-0923e1757519
+高雄 https://www.ebookservice.tw/ks/book/d012e570-9732-4f92-aef8-0923e1757519
+
+
+BMDuino整合數位型溫濕度偵測模組模組化程式開發
+新北 https://lib.ebookservice.tw/nt/#book/696f8b1c-6359-4006-9659-1b5027c6d1c3
+
+高雄 https://lib.ebookservice.tw/ks/#book/696f8b1c-6359-4006-9659-1b5027c6d1c3
+
+
+
+將單機版之溫溼度感測顯示應用整合網路應用情境之開發理念與技巧
+新北 https://lib.ebookservice.tw/nt/#book/9d1b2654-16e7-45f5-8f9d-3804e62b55a6
+
+高雄 https://lib.ebookservice.tw/ks/#book/9d1b2654-16e7-45f5-8f9d-3804e62b55a6
+
+
+
+09_從心出發使用BMduino開發板開發智慧家庭產品
+新北 https://lib.ebookservice.tw/nt/#book/45adc1b8-4f74-425e-bfe4-7ec5c4576d92
+
+高雄 https://lib.ebookservice.tw/ks/#book/45adc1b8-4f74-425e-bfe4-7ec5c4576d92
+
+
+
+
+09_從技術出發使用BMduino開發板開發智慧家庭產品
+新北 https://lib.ebookservice.tw/nt/#book/cbfe5d33-671e-4d1a-9788-0905bd7e32ed
+
+高雄 https://lib.ebookservice.tw/ks/#book/cbfe5d33-671e-4d1a-9788-0905bd7e32ed
+
+
+10_分散式物聯網套裝產品開發技術傳送溫濕度資料發送端之開發
+新北 https://lib.ebookservice.tw/nt/#book/bc3ccce9-c140-4c37-839e-6f62653712ba
+
+高雄 https://lib.ebookservice.tw/ks/#book/bc3ccce9-c140-4c37-839e-6f62653712ba
+
+
+
+11_Bmduino連上MQTTBroker準備工作
+新北 https://lib.ebookservice.tw/nt/#book/d0cd73cb-33b2-4a0f-a1fe-bf482dbf1bf0
+
+高雄 https://lib.ebookservice.tw/ks/#book/d0cd73cb-33b2-4a0f-a1fe-bf482dbf1bf0
+
+
+11_BMduino傳送溫溼度資料到MQTTBroker
+新北 https://lib.ebookservice.tw/nt/#book/75c2e51b-dcf5-4309-aae2-fe1e1a1fc69f
+
+高雄 https://lib.ebookservice.tw/ks/#book/75c2e51b-dcf5-4309-aae2-fe1e1a1fc69f
+
+
+
+11_Bmduino使用Python設計主動式MQTT資料代理人開發
+新北 https://lib.ebookservice.tw/nt/#book/cf2290ea-9fb7-4fc5-ae93-e35975bb383e
+高雄 https://lib.ebookservice.tw/ks/#book/cf2290ea-9fb7-4fc5-ae93-e35975bb383e
+
+
+12_Bmduino透過MQTTBroker傳送按鈕控制命令
+新北 https://www.ebookservice.tw/nt/book/85b89a2d-df1d-4e2a-a268-74f2cc5c7d5f
+高雄 https://www.ebookservice.tw/ks/book/85b89a2d-df1d-4e2a-a268-74f2cc5c7d5f
+
+
+
+12_BMduino連上MQTTBroker接收按鈕命令啟動繼電器工作
+新北 https://www.ebookservice.tw/nt/book/87cf0d35-8c48-4275-abfd-96fb9e2942dd
+高雄 https://www.ebookservice.tw/ks/book/87cf0d35-8c48-4275-abfd-96fb9e2942dd
+
+
+13_網站伺服器建置與設定與初始化
+新北 https://www.ebookservice.tw/nt/book/f8275736-9156-41a4-a8db-f4fe0f1a51fb
+高雄 https://www.ebookservice.tw/ks/book/f8275736-9156-41a4-a8db-f4fe0f1a51fb
+
+
+
+13_如何透過ADSL光纖網路建立網際網路上的雲端伺服器
+《如何透過ADSL光纖網路建立網際網路上的雲端伺服器》
+新北 https://www.ebookservice.tw/nt/book/53c70824-bb0a-4225-bcdd-c44d49d5fade
+高雄 https://www.ebookservice.tw/ks/book/53c70824-bb0a-4225-bcdd-c44d49d5fade
+
+13_如何快速建立血氧感測器之雲端資料代理人設計
+新北 https://www.ebookservice.tw/nt/book/21fa3e2c-f8c2-4ef0-85fc-6b3ff42cf9f9
+高雄 https://www.ebookservice.tw/ks/book/21fa3e2c-f8c2-4ef0-85fc-6b3ff42cf9f9
+
+
+14_物聯網架構下感測資料設計與規劃
+新北 https://www.ebookservice.tw/nt/book/05d7bb58-fb52-4ee1-97dc-3ca69e4616f3
+高雄 https://www.ebookservice.tw/ks/book/05d7bb58-fb52-4ee1-97dc-3ca69e4616f3
+
+14_利用使用歸屬概念整合物聯網架構下感測資料
+新北 https://www.ebookservice.tw/nt/book/a445709e-ceb2-4be6-9cdc-49765049b1ef
+高雄 https://www.ebookservice.tw/ks/book/a445709e-ceb2-4be6-9cdc-49765049b1ef
+
+ 
+15_快速建構血氧感測資料收集器之模組化方法
+新北 https://www.ebookservice.tw/nt/book/7c6a7a54-a4b9-4f41-b4c1-e1c6566ffad9
+高雄 https://www.ebookservice.tw/ks/book/7c6a7a54-a4b9-4f41-b4c1-e1c6566ffad9 
+
+
+15_BMduino整合溫溼度感測器查詢明細之雲端接口設計
+新北 https://www.ebookservice.tw/nt/book/018c72d0-0f50-4393-a8ff-12855f58bc45
+高雄 https://www.ebookservice.tw/ks/book/018c72d0-0f50-4393-a8ff-12855f58bc45
+
+
+15_BMduino整合血氧感測器網頁式查詢明細與圖表顯示
+新北 https://www.ebookservice.tw/nt/book/f536cfe2-00c5-4fd8-8187-35bab8dfb5e7
+高雄 https://www.ebookservice.tw/ks/book/f536cfe2-00c5-4fd8-8187-35bab8dfb5e7
+
+
+15_BMduino整合血氧感測器網頁式查詢明細與圖表顯示進階版
+新北 https://www.ebookservice.tw/nt/book/bd6174d4-954b-4a0a-86db-a413da802b5d
+高雄 https://www.ebookservice.tw/ks/book/bd6174d4-954b-4a0a-86db-a413da802b5d
+
+
+
+16.使用BMduino 開發板建立物聯網產品雛型
+https://youtube.com/live/w9ePT2IPP_U
+
+
+16_使用BMduino 開發板建立物聯網產品雛型之資料收集端開發
+新北 https://www.ebookservice.tw/nt/book/48f1bcd4-1b5e-4654-9774-b455395127a2
+高雄 https://www.ebookservice.tw/ks/book/48f1bcd4-1b5e-4654-9774-b455395127a2
+
+16_使用BMduino開發板建立物聯網產品雛型之雲端代理人開發
+新北 https://www.ebookservice.tw/nt/book/f1493fa2-6696-448f-8ef8-2426e065d5fa
+高雄 https://www.ebookservice.tw/ks/book/f1493fa2-6696-448f-8ef8-2426e065d5fa
+
+16_使用BMduino開發板建立物聯網產品雛型之感測資料顯示開發
+新北 https://www.ebookservice.tw/nt/book/faf0d8c2-6084-440a-a08c-73f5a8d12d96
+高雄 https://www.ebookservice.tw/ks/book/faf0d8c2-6084-440a-a08c-73f5a8d12d96
+
+16_BMduino整合體溫裝置彙總表程式設計
+新北 https://www.ebookservice.tw/nt/book/bf0dfb2d-3ce0-492f-b544-0af6d642d079
+高雄 https://www.ebookservice.tw/ks/book/bf0dfb2d-3ce0-492f-b544-0af6d642d079
+
+
+16_BMduino整合體溫裝置明細表程式設計
+新北 https://www.ebookservice.tw/nt/book/c0da1150-29e0-42d7-86f6-e72d49459682
+高雄 https://www.ebookservice.tw/ks/book/c0da1150-29e0-42d7-86f6-e72d49459682
+
+
+16_BMduino整合血氧感測器網頁式查詢明細與圖表顯示進階版
+新北 https://www.ebookservice.tw/nt/book/bd6174d4-954b-4a0a-86db-a413da802b5d
+高雄 https://www.ebookservice.tw/ks/book/bd6174d4-954b-4a0a-86db-a413da802b5d
+
+
+
+17_BMduino整合語音播放擴充板模組化開發
+新北 https://www.ebookservice.tw/nt/book/9f33e420-9eb7-4732-a67a-c7342ef3b2d8
+高雄 https://www.ebookservice.tw/ks/book/9f33e420-9eb7-4732-a67a-c7342ef3b2d8
+
+
+17_BMduino整合語音播放溫溼度系統開發
+新北 https://www.ebookservice.tw/nt/book/06fc0c78-55a3-4f2f-a90f-596ce19359d1
+高雄 https://www.ebookservice.tw/ks/book/06fc0c78-55a3-4f2f-a90f-596ce19359d1
+
+18_整合多種感測器與語音模組，進行智慧應用
+https://youtube.com/live/4Pw-U5YG4Z0
+
+
+18_BMduino整合MQTT之語音撥放系統開發封面
+新北 https://www.ebookservice.tw/nt/book/2fffbb69-6bd6-49e1-b1bd-699c07c128be
+高雄 https://www.ebookservice.tw/ks/book/2fffbb69-6bd6-49e1-b1bd-699c07c128be
+
+
+
+19_BMduino整合二氧化碳偵測模組
+新北 https://lib.ebookservice.tw/nt/#book/187a0468-e1f1-417d-929d-49ce0d5b7710
+高雄 https://lib.ebookservice.tw/ks/#book/187a0468-e1f1-417d-929d-49ce0d5b7710
+
+
+
+19_BMDuino二氧化碳氣體感測模組化介紹
+新北 https://www.ebookservice.tw/nt/book/ef1a4cea-b267-4e80-b73f-ea4f3892c552
+高雄 https://www.ebookservice.tw/ks/book/ef1a4cea-b267-4e80-b73f-ea4f3892c552
+
+
+
+19_BMduino整合二氧化碳感測器之雲端資料庫設計
+新北 https://www.ebookservice.tw/nt/book/9fdf7044-78b7-47d3-ab8e-34db0a7f57f6
+高雄 https://www.ebookservice.tw/ks/book/9fdf7044-78b7-47d3-ab8e-34db0a7f57f6
+
+
+
+19_如何快速建立二氧化碳感測器之雲端資料代理人設計
+新北 https://www.ebookservice.tw/nt/book/96006f45-e0f4-4f83-8bf9-83841f8b7a6b
+高雄 https://www.ebookservice.tw/ks/book/96006f45-e0f4-4f83-8bf9-83841f8b7a6b
+
+
+19_快速建構二氧化碳感測資料查詢明細之雲端接口設計
+新北 https://www.ebookservice.tw/nt/book/760bcae7-e595-4236-908e-06f452bd70db
+高雄 https://www.ebookservice.tw/ks/book/760bcae7-e595-4236-908e-06f452bd70db
+
+
+
+19_BMDuino整合AI工具快速開發視覺化圖表之設計
+新北 https://www.ebookservice.tw/nt/book/b1c8492a-ff66-4400-8921-ab5a1da74d8c
+高雄 https://www.ebookservice.tw/ks/book/b1c8492a-ff66-4400-8921-ab5a1da74d8c
+
+
+
+20_BMduino整合PIR探測模組
+新北 https://lib.ebookservice.tw/nt/#book/9c76d8c9-decd-43ab-9786-0c1aedfd77c7
+高雄 https://lib.ebookservice.tw/ks/#book/9c76d8c9-decd-43ab-9786-0c1aedfd77c7
+
+
+	
+20_BMduino整合PIR探測模組化開發
+新北 https://www.ebookservice.tw/nt/book/ab4e6ec2-ea1a-46dc-a815-6dc8acf7b78a
+高雄 https://www.ebookservice.tw/ks/book/ab4e6ec2-ea1a-46dc-a815-6dc8acf7b78a
+
+
+20_BMduino整合語音播放擴充板
+新北 https://lib.ebookservice.tw/nt/#book/e2ff0b01-7ae1-456c-a9c5-6e7a7385b01f
+高雄 https://lib.ebookservice.tw/ks/#book/e2ff0b01-7ae1-456c-a9c5-6e7a7385b01f
+
+
+
+20_BMduino入侵偵測系統語音準備
+新北 https://www.ebookservice.tw/nt/book/a3304f18-33a4-427e-8ce6-bb968b581b8d
+高雄 https://www.ebookservice.tw/ks/book/a3304f18-33a4-427e-8ce6-bb968b581b8d
+
+
+20_BMduino開發非法入侵語音警示系統端開發
+新北 https://www.ebookservice.tw/nt/book/11038b7d-3711-4c62-9ba8-8456f0ec1d1a
+高雄 https://www.ebookservice.tw/ks/book/11038b7d-3711-4c62-9ba8-8456f0ec1d1a
+
+
+20_BMduino開發非法入侵感測與警示產品
+新北 https://www.ebookservice.tw/nt/book/aba05f5e-d7d8-45d9-9ffb-09c39852bf39
+高雄 https://www.ebookservice.tw/ks/book/aba05f5e-d7d8-45d9-9ffb-09c39852bf39
+
+
+https://youtube.com/live/gOJHIljE4q4
+
+-----Sensor Modules Coding-------------------
+BMduinoOLED顯示器模組化介紹
+新北 https://lib.ebookservice.tw/nt/#book/9d4a23b2-6967-4493-9f4f-177c7fd9c102
+高雄 https://lib.ebookservice.tw/ks/#book/9d4a23b2-6967-4493-9f4f-177c7fd9c102
+
+21_介紹 BMduino 開發板藍牙通訊，如何讀取藍牙相關概念與設計
+https://youtube.com/live/unjB-vQC9aQ
+
+	
+21_BMduino整合藍牙5BLE模組
+新北 https://lib.ebookservice.tw/nt/#book/829db0a4-7853-445b-bdd5-2f56a7647f57
+高雄 https://lib.ebookservice.tw/ks/#book/829db0a4-7853-445b-bdd5-2f56a7647f57
+
+
+22_介紹 BMduino 開發板如何透過藍牙通訊，整合現有APPs來開發產品
+https://youtube.com/live/gOJHIljE4q4
+
+BMduino 開發藍牙二通訊概念與設計
+國臺圖(國立臺灣圖書館)：https://www.ebookservice.tw/ntl2/book/92366cdc-1c42-46f2-a2b6-399d6966b0d7
+
+
+23.介紹APP Inventor 安裝、設定、開發環境介 紹與簡單範例介紹
+https://youtube.com/live/qnQFAM0TEFk
+
+
+24.整合 BMduino 開發板與 APP Inventor 整合開發
+https://youtube.com/live/EUahW7HsWxI
+
+------------Bmduino雲端技術簡報-------------
+BMduino整合雲端主頁設計
+新北 https://lib.ebookservice.tw/nt/#book/d8572280-da8f-4b93-89df-3aa495ee3da3
+高雄 https://lib.ebookservice.tw/ks/#book/d8572280-da8f-4b93-89df-3aa495ee3da3
+
+
+BMduino整合雲端主頁模組化設計
+新北 https://lib.ebookservice.tw/nt/#book/b8da721b-7910-4927-9445-41ad7257e9e9
+高雄 https://lib.ebookservice.tw/ks/#book/b8da721b-7910-4927-9445-41ad7257e9e9
+
+
+BMDuino整合AI工具快速開發雲端主頁菜單設計
+新北 https://www.ebookservice.tw/nt/book/8caf240e-ebb0-481c-bd1f-d73e728dc947
+高雄 https://www.ebookservice.tw/ks/book/8caf240e-ebb0-481c-bd1f-d73e728dc947
+
+
+BMDuino整合AI工具快速開發視覺化圖表之設計
+新北 https://www.ebookservice.tw/nt/book/b1c8492a-ff66-4400-8921-ab5a1da74d8c
+高雄 https://www.ebookservice.tw/ks/book/b1c8492a-ff66-4400-8921-ab5a1da74d8c
+
+
+BMduino開發二氧化碳氣體感測產品
+新北 https://www.ebookservice.tw/nt/book/fed7bb01-eb22-46fe-9307-8af8d965ba3e
+高雄 https://www.ebookservice.tw/ks/book/fed7bb01-eb22-46fe-9307-8af8d965ba3e
+
+
+-----IOT-------------------
+
+
+BMDuino網站伺服器XAMPP安裝與初始化設計
+
+新北 https://lib.ebookservice.tw/nt/#book/4b8fc1d6-10ab-4b1c-a7c3-c87748f0c84c
+
+高雄 https://lib.ebookservice.tw/ks/#book/4b8fc1d6-10ab-4b1c-a7c3-c87748f0c84c
+
+
+
+BMduino如何讀取json程式設計
+
+新北　https://lib.ebookservice.tw/nt/#book/1112ddf7-50d2-43ad-9a23-510089792de8
+
+高雄　https://lib.ebookservice.tw/ks/#book/1112ddf7-50d2-43ad-9a23-510089792de8
+
+ 
+ 
+BMDuino網站伺服器XAMPP安裝與初始化設計
+新北 https://lib.ebookservice.tw/nt/#book/8e1d2ade-dc30-42e2-bcf7-be0cb13a3dd7
+	
+高雄 https://lib.ebookservice.tw/ks/#book/8e1d2ade-dc30-42e2-bcf7-be0cb13a3dd7 
+ 
+ 
+BMduino使用PHP開發IDE NetBeans安裝與設定
+新北 https://lib.ebookservice.tw/nt/#book/8e1d2ade-dc30-42e2-bcf7-be0cb13a3dd7
+
+高雄 https://lib.ebookservice.tw/ks/#book/8e1d2ade-dc30-42e2-bcf7-be0cb13a3dd7 
+ 
+ 
+BMDuino整合HighCharts安裝與設定
+新北 https://lib.ebookservice.tw/nt/#book/326d3b6a-c9cb-44b1-b0ae-6d792414aa6d
+
+高雄 https://lib.ebookservice.tw/ks/#book/326d3b6a-c9cb-44b1-b0ae-6d792414aa6d 
+ 
+
+BMDuino整合Qt Designer安裝與設定
+新北 https://lib.ebookservice.tw/nt/#book/0da48ec7-96f8-4e5c-a021-90c4e82d7e05
+
+高雄 https://lib.ebookservice.tw/ks/#book/0da48ec7-96f8-4e5c-a021-90c4e82d7e05
+
+
+BMDuino整合QT Designer之Python套件安裝與設定
+新北 https://lib.ebookservice.tw/nt/#book/fa93becd-f336-4a74-8c87-010ed846a1f3
+
+高雄 https://lib.ebookservice.tw/ks/#book/fa93becd-f336-4a74-8c87-010ed846a1f3
+
+
+BMDuino整合雲端主頁設計
+新北 https://lib.ebookservice.tw/nt/#book/d8572280-da8f-4b93-89df-3aa495ee3da3
+
+高雄 https://lib.ebookservice.tw/ks/#book/d8572280-da8f-4b93-89df-3aa495ee3da3
+
+
+BMDuino整合雲端主頁模組化設計
+新北 https://lib.ebookservice.tw/nt/#book/b8da721b-7910-4927-9445-41ad7257e9e9
+
+高雄 https://lib.ebookservice.tw/ks/#book/b8da721b-7910-4927-9445-41ad7257e9e9
+
+
+BMDuino整合RFID卡號之雲端資料庫設計
+新北 https://lib.ebookservice.tw/nt/#book/309817a0-9bc0-4480-a9c1-1185da5af301
+
+高雄 https://lib.ebookservice.tw/ks/#book/309817a0-9bc0-4480-a9c1-1185da5af301
+
+
+
+BMDuino整合溫溼度感測器之雲端資料庫設計
+新北 https://lib.ebookservice.tw/nt/#book/2111fe02-9e6d-40e7-9f70-6e30a988d305
+
+高雄 https://lib.ebookservice.tw/ks/#book/2111fe02-9e6d-40e7-9f70-6e30a988d305
+
+
+
+BMDuino整合溫溼度感測器之雲端版資料代理人設計
+新北 https://lib.ebookservice.tw/nt/#book/8887de5a-97e1-4b63-81d6-df316e2b1077
+
+高雄 https://lib.ebookservice.tw/ks/#book/8887de5a-97e1-4b63-81d6-df316e2b1077
+
+
+
+
+BMDuino整合溫溼度裝置彙總表程式設計
+新北 https://lib.ebookservice.tw/nt/#book/26db43a6-b415-41bb-a6d1-a70a5b8318ea
+
+高雄 https://lib.ebookservice.tw/ks/#book/26db43a6-b415-41bb-a6d1-a70a5b8318ea
+
+
+
+BMDuino整合溫溼度裝置明細表程式設計
+新北 https://lib.ebookservice.tw/nt/#book/ae214ac6-3076-4445-a91e-2436e3a171ac
+
+高雄 https://lib.ebookservice.tw/ks/#book/ae214ac6-3076-4445-a91e-2436e3a171ac
+
+
+BMDuino整合溫溼度裝置視覺化彙總表程式設計
+新北 https://lib.ebookservice.tw/nt/#book/7cf6abd4-1d03-402b-857b-3c4969365151
+
+高雄 https://lib.ebookservice.tw/ks/#book/7cf6abd4-1d03-402b-857b-3c4969365151
+
+
+
+BMDuino整合單一裝置之溫溼度線性圖表程式設計(HightChart版)
+新北 https://lib.ebookservice.tw/nt/#book/a943cbf8-baa1-4bb3-87da-27bf872c4a96
+
+高雄 https://lib.ebookservice.tw/ks/#book/a943cbf8-baa1-4bb3-87da-27bf872c4a96
+
+
+BMDuino整合溫溼度感測器查詢明細之雲端接口設計
+新北 https://lib.ebookservice.tw/nt/#book/933c6724-6772-433d-8afa-1296e20fdd1b
+
+高雄 https://lib.ebookservice.tw/ks/#book/933c6724-6772-433d-8afa-1296e20fdd1b
+
+
+BMDuino整合溫溼度感測器網頁式查詢明細與圖表顯示
+新北 https://lib.ebookservice.tw/nt/#book/156f8321-822c-48d2-8d6e-dd67ddd764ca
+
+高雄 https://lib.ebookservice.tw/ks/#book/156f8321-822c-48d2-8d6e-dd67ddd764ca
+
+
+
+-------------------------------------------------
+
+
+BMDuino整合RFID卡號之雲端卡號資料管理篇
+新北 https://lib.ebookservice.tw/nt/#book/396e772a-c2bc-451a-8a77-aec6888b2701
+
+高雄 https://lib.ebookservice.tw/ks/#book/396e772a-c2bc-451a-8a77-aec6888b2701
+
+
+BMDuino整合RFID卡號之雲端卡號資料異動管理篇
+新北 https://lib.ebookservice.tw/nt/#book/d0255a4f-1808-4a77-aec4-012dd8993696
+
+高雄 https://lib.ebookservice.tw/ks/#book/d0255a4f-1808-4a77-aec4-012dd8993696
+
+
+BMDuino雲端型RFID門禁系統之進出功能開發
+新北 https://lib.ebookservice.tw/nt/#book/27b37444-3fa7-4e78-8663-6eb3c48d1b4e
+
+高雄 https://lib.ebookservice.tw/ks/#book/27b37444-3fa7-4e78-8663-6eb3c48d1b4e
+
+
+BMDuino整合RFID裝置之雲端卡號註冊篇
+新北 https://lib.ebookservice.tw/nt/#book/cf412f20-b453-4702-a5d4-42d5a288f1d9
+
+高雄 https://lib.ebookservice.tw/ks/#book/cf412f20-b453-4702-a5d4-42d5a288f1d9
+
+
+BMDuino整合RFID裝置之雲端卡號停用篇
+新北 https://lib.ebookservice.tw/nt/#book/b3d58a07-75d9-44f4-a5b4-e89b75590bdb
+
+高雄 https://lib.ebookservice.tw/ks/#book/b3d58a07-75d9-44f4-a5b4-e89b75590bdb
+
+
+BMDuino整合RFID裝置之雲端卡號作廢篇
+新北 https://lib.ebookservice.tw/nt/#book/58aa8275-215d-444c-bba1-9edd93c5c48a
+
+高雄 https://lib.ebookservice.tw/ks/#book/58aa8275-215d-444c-bba1-9edd93c5c48a
+
+
+
+
+
+-----------------------
+BMDuino雲端型RFID門禁開發
+新北 https://lib.ebookservice.tw/nt/#book/18faa0c7-da63-475d-8a4e-f461514ff082
+
+高雄 https://lib.ebookservice.tw/ks/#book/18faa0c7-da63-475d-8a4e-f461514ff082
+
+
+
+Arduino開發工具安裝與設定
+https://www.ebookservice.tw/ks/book/a1571cfe-628a-41bd-a226-1bb494de03a7
+
+
+
+安裝CH34X USB驅動程式
+https://www.ebookservice.tw/ks/book/2b76fa17-295a-4ff7-8280-18ba39851aea
+
+
+安裝CP210X USB驅動程式
+https://www.ebookservice.tw/ks/book/79c3ec0e-e558-453a-84e0-8e3c46d66859
+
+
+如何準備盛群盃競賽綜合經驗談
+新北 https://lib.ebookservice.tw/nt/#book/c1dcf00c-b529-4793-a357-ba749baaaf3c
+
+高雄 https://lib.ebookservice.tw/ks/#book/c1dcf00c-b529-4793-a357-ba749baaaf3c
+
+
+
+
+盛群盃HOLTEK MCU 創意大賽參賽小秘訣
+新北 https://lib.ebookservice.tw/nt/#book/c109f608-fc95-4a4c-aed2-9ac59a694bb0
+
+高雄 https://lib.ebookservice.tw/ks/#book/c109f608-fc95-4a4c-aed2-9ac59a694bb0
+
+
+
+
+BMDuino整合NFC讀寫器擴充板
+新北 https://www.ebookservice.tw/nt/book/0c89f865-da47-40ba-b2c0-4a66b51f6eb3
+高雄 https://www.ebookservice.tw/ks/book/0c89f865-da47-40ba-b2c0-4a66b51f6eb3
+
+
+BMDuino整合血氧心率模組
+新北 https://lib.ebookservice.tw/nt/#book/fec99ad3-5ec5-46de-9798-55c7c8496a85
+
+高雄 https://lib.ebookservice.tw/ks/#book/fec99ad3-5ec5-46de-9798-55c7c8496a85
+
+
+BMDuino整合氣壓感測模組
+新北 https://lib.ebookservice.tw/nt/#book/e6a758e0-e15a-43b8-8a69-0c0a0294f8af
+
+高雄 https://lib.ebookservice.tw/ks/#book/e6a758e0-e15a-43b8-8a69-0c0a0294f8af
+
+
+BMDuino整合第二代秤重模組
+新北 https://lib.ebookservice.tw/nt/#book/6e964642-9c9b-43b5-99be-50d4b61c9f69
+
+高雄 https://lib.ebookservice.tw/ks/#book/6e964642-9c9b-43b5-99be-50d4b61c9f69
+
+
+BMDuino整合Oled12864
+新北 https://www.ebookservice.tw/nt/book/8b78c225-8a32-4ebe-b12c-471f7b2bad55
+
+高雄 https://www.ebookservice.tw/ks/book/8b78c225-8a32-4ebe-b12c-471f7b2bad55
+
+BMDuino整合繼電器模組
+新北 https://lib.ebookservice.tw/nt/#book/8012850c-d514-4115-9d8e-03b885bd2cf5
+
+高雄 https://lib.ebookservice.tw/ks/#book/8012850c-d514-4115-9d8e-03b885bd2cf5
+
+BMduino整合多繼電器模組
+新北 https://www.ebookservice.tw/nt/book/2f3efd0f-32a7-4866-9a4d-9ba35d5a0bcf
+高雄 https://www.ebookservice.tw/ks/book/2f3efd0f-32a7-4866-9a4d-9ba35d5a0bcf
+
+
+ 
+BMDuino整合PIR探測模組
+新北 https://lib.ebookservice.tw/nt/#book/9c76d8c9-decd-43ab-9786-0c1aedfd77c7
+
+高雄 https://lib.ebookservice.tw/ks/#book/9c76d8c9-decd-43ab-9786-0c1aedfd77c7
+
+
+《BMDuino整合IIC擴展模組》
+新北 https://www.ebookservice.tw/nt/book/17cb03c1-d33e-4bfc-8354-f5b05ae90cd9
+高雄 https://www.ebookservice.tw/ks/book/17cb03c1-d33e-4bfc-8354-f5b05ae90cd9
+
+《BMduino整合UART擴展模組》
+新北 https://www.ebookservice.tw/nt/book/39dc188e-2971-4787-8655-c465dad9613a
+高雄 https://www.ebookservice.tw/ks/book/39dc188e-2971-4787-8655-c465dad9613a
+
+
+
+BMDuino整合ESP-12F WiFi模組
+新北 https://lib.ebookservice.tw/nt/#book/f88b4e3f-7865-4dda-bd7e-519347a47a3c
+
+高雄 https://lib.ebookservice.tw/ks/#book/f88b4e3f-7865-4dda-bd7e-519347a47a3c
+
+
+BMduinoWiFi模組化介紹
+新北 https://www.ebookservice.tw/nt/book/d1e648cb-908a-40a5-83c2-a62e9e48b2b4
+高雄 https://www.ebookservice.tw/ks/book/d1e648cb-908a-40a5-83c2-a62e9e48b2b4
+
+
+BMDuino整合433MHz GFSK收發透傳模組
+新北 https://lib.ebookservice.tw/nt/#book/cff7232b-f3ab-486e-b51c-afa76c4f0997
+
+高雄 https://lib.ebookservice.tw/ks/#book/cff7232b-f3ab-486e-b51c-afa76c4f0997
+
+
+
+
+BMDuino整合二氧化碳偵測模組
+新北 https://lib.ebookservice.tw/nt/#book/187a0468-e1f1-417d-929d-49ce0d5b7710
+
+高雄 https://lib.ebookservice.tw/ks/#book/187a0468-e1f1-417d-929d-49ce0d5b7710
+
+
+
+BMDuino整合VOC氣體數位模組
+新北 https://lib.ebookservice.tw/nt/#book/7edb012f-a0ea-47b5-9acd-aa970f28247a
+
+高雄 https://lib.ebookservice.tw/ks/#book/7edb012f-a0ea-47b5-9acd-aa970f28247a
+
+
+BMDuino整合酒精檢測模組
+新北 https://lib.ebookservice.tw/nt/#book/f14c12f5-fae0-4aa0-b6e4-2dd4f14cdcd7
+
+高雄 https://lib.ebookservice.tw/ks/#book/f14c12f5-fae0-4aa0-b6e4-2dd4f14cdcd7
+
+
+
+BMDuino整合催化燃燒式燃氣偵測模組
+新北 https://lib.ebookservice.tw/nt/#book/b8737a84-1ead-4c80-b254-93fc9550314f
+
+高雄 https://lib.ebookservice.tw/ks/#book/b8737a84-1ead-4c80-b254-93fc9550314f
+
+
+
+BMDuino整合MPU-6050感測模組
+新北 https://lib.ebookservice.tw/nt/#book/164ea2b6-f138-4365-b977-0cf3f3550365
+
+高雄 https://lib.ebookservice.tw/ks/#book/164ea2b6-f138-4365-b977-0cf3f3550365
+
+
+BMDuino整合RGB LED 8x8模組
+新北 https://lib.ebookservice.tw/nt/#book/29a5027b-2513-4774-a66f-2b9a808923c6
+
+高雄 https://lib.ebookservice.tw/ks/#book/29a5027b-2513-4774-a66f-2b9a808923c6
+
+
+BMDuino整合16鍵電容式觸控感測擴充板
+新北 https://lib.ebookservice.tw/nt/#book/4b7b4b51-f85f-49a3-b435-4c0d38ff0141
+
+高雄 https://lib.ebookservice.tw/ks/#book/4b7b4b51-f85f-49a3-b435-4c0d38ff0141
+
+
+BMDuino整合震動感測模組
+新北 https://lib.ebookservice.tw/nt/#book/a57d70b5-39a3-4b78-a45a-97949e89d559
+
+高雄 https://lib.ebookservice.tw/ks/#book/a57d70b5-39a3-4b78-a45a-97949e89d559
+
+
+BMDuino開發板整合4位數14段碼顯示模組
+新北https://lib.ebookservice.tw/nt/#book/3a6e2641-0b4d-42ec-8654-5cb176476be0
+
+高雄https://lib.ebookservice.tw/ks/#book/3a6e2641-0b4d-42ec-8654-5cb176476be0
+
+
+BMDuino整合雷射測距模組
+新北 https://lib.ebookservice.tw/nt/#book/d82569ca-46b5-45a6-9513-18779837635d
+
+高雄 https://lib.ebookservice.tw/ks/#book/d82569ca-46b5-45a6-9513-18779837635d
+
+
+
+BMDuino整合環境光感測模組
+新北 https://lib.ebookservice.tw/nt/#book/6b675ec3-15aa-4f0c-a5d2-903d8e7ccd36
+
+高雄 https://lib.ebookservice.tw/ks/#book/6b675ec3-15aa-4f0c-a5d2-903d8e7ccd36
+
+
+BMDuino整合接近感應模組
+新北 https://lib.ebookservice.tw/nt/#book/14a765ab-cbfe-4335-b365-3204fef5d01e
+
+高雄 https://lib.ebookservice.tw/ks/#book/14a765ab-cbfe-4335-b365-3204fef5d01e
+
+
+BMDuino整合4鍵與滑條型電容式觸控感測擴充板
+新北 https://lib.ebookservice.tw/nt/#book/7d3a6f92-018b-45d4-aa54-aca9cbbfb70c
+
+高雄 https://lib.ebookservice.tw/ks/#book/eed82bf5-7722-401d-a0eb-08e403a73b83
+
+
+BMDuino整合4鍵與滾輪型電容式觸控感測擴充板
+新北 https://lib.ebookservice.tw/nt/#book/4794c63a-f4da-4b19-ada4-8ac7912951db
+
+高雄https://lib.ebookservice.tw/nt/#book/4794c63a-f4da-4b19-ada4-8ac7912951db
+
+
+BMDuino整合1D手勢識別感測模組
+台北 https://lib.ebookservice.tw/nt/#book/16b9e412-8389-4ccf-ba09-0eee440fb452
+
+高雄 https://lib.ebookservice.tw/ks/#book/16b9e412-8389-4ccf-ba09-0eee440fb452
+
+
+BMDuino整合四通道馬達驅動擴充板
+新北 https://lib.ebookservice.tw/nt/#book/5f81c7af-97ee-494c-9777-c1a62838b6d5
+
+高雄 https://lib.ebookservice.tw/ks/#book/5f81c7af-97ee-494c-9777-c1a62838b6d5
+
+
+BMDuino整合數位型溫濕度偵測模組
+新北https://lib.ebookservice.tw/nt/#book/891e7da5-0157-4f66-aae7-4f1840f5ff5e
+
+高雄https://lib.ebookservice.tw/ks/#book/891e7da5-0157-4f66-aae7-4f1840f5ff5e
+
+
+
+BMDuino整合聲音偵測模組
+新北 https://lib.ebookservice.tw/nt/#book/70832434-a7fe-450c-91a0-b387b72ea95b
+
+高雄 https://lib.ebookservice.tw/ks/#book/70832434-a7fe-450c-91a0-b387b72ea95b
+
+
+BMDuino整合藍牙5BLE模組
+新北 https://lib.ebookservice.tw/nt/#book/829db0a4-7853-445b-bdd5-2f56a7647f57
+
+高雄https://lib.ebookservice.tw/ks/#book/829db0a4-7853-445b-bdd5-2f56a7647f57
+
+
+BMDuino整合土壤濕度感測模組
+新北 https://lib.ebookservice.tw/nt/#book/9ee07cae-52eb-4ecd-880c-5ba5532acaf7
+
+高雄 https://lib.ebookservice.tw/nt/#book/9ee07cae-52eb-4ecd-880c-5ba5532acaf7
+
+
+BMDuino整合紅外測溫模組
+新北 https://lib.ebookservice.tw/nt/#book/2b4ecace-22c5-4cf8-bde6-717f27dcc277
+
+高雄 https://lib.ebookservice.tw/ks/#book/2b4ecace-22c5-4cf8-bde6-717f27dcc277
+ 
+ 
+BMDuino整合語音播放擴充板
+新北 https://lib.ebookservice.tw/nt/#book/e2ff0b01-7ae1-456c-a9c5-6e7a7385b01f
+
+高雄 https://lib.ebookservice.tw/ks/#book/e2ff0b01-7ae1-456c-a9c5-6e7a7385b01f
+
+ 
+BMDuino整合LED按鍵模組
+新北 https://lib.ebookservice.tw/nt/#book/c7fe9dac-3fb7-47c0-bdfe-f8245db8daa2
+
+高雄 https://lib.ebookservice.tw/ks/#book/c7fe9dac-3fb7-47c0-bdfe-f8245db8daa2
+
+
+BMDuino整合多LED按鍵模組
+新北 https://www.ebookservice.tw/nt/book/8fdbf15d-e9ff-404e-a541-b90df143ff3d
+高雄 https://www.ebookservice.tw/ks/book/8fdbf15d-e9ff-404e-a541-b90df143ff3d
+
+
+BMDuino整合接近與環境光感測模組
+新北 https://lib.ebookservice.tw/nt/#book/c7fe9dac-3fb7-47c0-bdfe-f8245db8daa2
+
+高雄 https://lib.ebookservice.tw/ks/#book/c7fe9dac-3fb7-47c0-bdfe-f8245db8daa2
+ 
+ 
+ 
+ 
